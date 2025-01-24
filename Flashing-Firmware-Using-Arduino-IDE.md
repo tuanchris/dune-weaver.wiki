@@ -1,5 +1,3 @@
-# Flashing Firmware Using Arduino IDE
-
 This guide provides instructions on how to flash firmware to your device using the Arduino IDE. Make sure to follow each step carefully to avoid issues.
 
 ## Prerequisites
