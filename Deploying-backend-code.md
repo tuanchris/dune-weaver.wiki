@@ -198,5 +198,3 @@ If you encounter issues with the Docker deployment, check the logs:
 ```sh
 docker compose logs -f
 ```
-
-For further assistance, join our Discord [here](https://discord.gg/YZ8PTezVHt).
