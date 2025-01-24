@@ -32,10 +32,10 @@ SSH allows you to remotely access your Raspberry Pi for setup and maintenance.
 
 ### Steps:
 1. Insert the SD card into the Raspberry Pi and power it on.
-2. Find the IP address of your Raspberry Pi on your network. You can check this from your router or use a network scanning tool like `nmap`.
+2. You can connect to your Raspberry Pi using its hostname instead of an IP address. By default, you can use `raspberrypi.local`.
 3. Open a terminal and connect via SSH:
    ```sh
-   ssh pi@<your-pi-ip-address>
+   ssh pi@raspberrypi.local
    ```
 4. When prompted, enter the default password (`raspberry`) or the one you configured during setup.
 
@@ -76,20 +76,16 @@ Using Docker for deployment provides several advantages:
 ### Deploying Dune Weaver Using Docker Compose
 Instead of manually running Docker commands, use the provided `docker-compose.yml` file to deploy Dune Weaver.
 
-1. Install Docker Compose:
-   ```sh
-   sudo apt install docker-compose -y
-   ```
-2. Clone the Dune Weaver repository:
+1. Clone the Dune Weaver repository:
    ```sh
    git clone https://github.com/tuanchris/dune-weaver
    cd dune-weaver
    ```
-3. Run the service using Docker Compose:
+2. Run the service using Docker Compose:
    ```sh
    docker-compose up -d
    ```
-4. To stop the service:
+3. To stop the service:
    ```sh
    docker-compose down
    ```
@@ -99,47 +95,100 @@ This method ensures that all necessary dependencies and configurations are manag
 ---
 
 ## Python Script Deployment
-For devices that do not support Docker or if you prefer a manual setup, you can run the backend as a Python script.
+For devices that do not support Docker or if you prefer a manual setup, you can run the backend as a Python script. If you want the script to start automatically on boot, follow the instructions below.
 
-### Install Dependencies
-1. Update your system:
-   ```sh
-   sudo apt update && sudo apt upgrade -y
-   ```
-2. Install Python and required dependencies:
-   ```sh
-   sudo apt install python3 python3-pip -y
-   pip3 install -r requirements.txt
-   ```
+### One-Time Running of the Script
+If you want to run the script manually without setting it up to start on boot, use the following commands:
 
-### Run the Script
-1. Clone the Dune Weaver repository:
+1. Install Python virtual environment:
    ```sh
-   git clone https://github.com/tuanchris/dune-weaver
-   cd dune-weaver
+   sudo apt install python3-venv
    ```
-2. Start the backend:
+2. Create and activate a virtual environment:
    ```sh
-   python3 backend.py
+   python3 -m venv .venv
+   source .venv/bin/activate
    ```
-3. If you want the script to run continuously, consider using `screen` or `tmux`:
+3. Install dependencies:
    ```sh
-   screen -S dune-weaver python3 backend.py
+   pip install -r requirements.txt
+   ```
+4. Run the application:
+   ```sh
+   python app.py
    ```
 
----
+### Start the Script on Boot
+To ensure the script runs on startup, create a systemd service. If you change your username, substitute yours for pi below.
 
-## Updating the Software
-### Docker Auto-Update
-If you are using Docker, updates can be applied from the web interface.
+1. Create a new service file:
+   ```sh
+   sudo nano /etc/systemd/system/dune-weaver.service
+   ```
+2. Add the following content:
+   ```ini
+   [Unit]
+   Description=Dune Weaver Backend
+   After=network.target
 
-### Manual Update (Python Script)
-To manually update the Python script version:
-```sh
-cd dune-weaver
-git pull origin main
-python3 backend.py
-```
+   [Service]
+   ExecStart=/home/pi/dune-weaver/.venv/bin/python /home/pi/dune-weaver/app.py
+   WorkingDirectory=/home/pi/dune-weaver
+   Restart=always
+   User=pi
+   
+   [Install]
+   WantedBy=multi-user.target
+   ```
+3. Save the file and reload systemd:
+   ```sh
+   sudo systemctl daemon-reload
+   ```
+4. Enable and start the service:
+   ```sh
+   sudo systemctl enable dune-weaver
+   sudo systemctl start dune-weaver
+   ```
+5. To check the status of the service:
+   ```sh
+   sudo systemctl status dune-weaver
+   ```
+
+#### Start the Script on Boot
+To ensure the script runs on startup, create a systemd service:
+
+1. Create a new service file:
+   ```sh
+   sudo nano /etc/systemd/system/dune-weaver.service
+   ```
+2. Add the following content:
+   ```ini
+   [Unit]
+   Description=Dune Weaver Backend
+   After=network.target
+
+   [Service]
+   ExecStart=/usr/bin/python3 /home/pi/dune-weaver/backend.py
+   WorkingDirectory=/home/pi/dune-weaver
+   Restart=always
+   User=pi
+   
+   [Install]
+   WantedBy=multi-user.target
+   ```
+3. Save the file and reload systemd:
+   ```sh
+   sudo systemctl daemon-reload
+   ```
+4. Enable and start the service:
+   ```sh
+   sudo systemctl enable dune-weaver
+   sudo systemctl start dune-weaver
+   ```
+5. To check the status of the service:
+   ```sh
+   sudo systemctl status dune-weaver
+   ```
 
 ---
 
@@ -147,14 +196,7 @@ python3 backend.py
 ### Check Docker Logs
 If you encounter issues with the Docker deployment, check the logs:
 ```sh
-docker logs dune-weaver
+docker compose logs -f
 ```
 
-### Debugging Python Script Issues
-For Python script issues, run the script in debug mode:
-```sh
-python3 backend.py --debug
-```
-
-For further assistance, check the project documentation or open an issue on the [GitHub repository](https://github.com/tuanchris/dune-weaver).
-
+For further assistance, join our Discord [here](https://discord.gg/YZ8PTezVHt).
