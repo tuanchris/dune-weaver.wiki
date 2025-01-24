@@ -1,5 +1,3 @@
-# Dune Weaver Deployment Guide
-
 There are two modes of deployment for backend code: **Docker** and **Python script**. If you are using any of the following supported devices, it is recommended to use Docker. Ensure that the OS is **64-bit**.
 
 ## Supported Devices
