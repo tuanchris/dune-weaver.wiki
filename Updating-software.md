@@ -1,4 +1,4 @@
-## Docker deployment
+## Docker Deployment
 
 To update the software, run the following commands:
 
@@ -10,15 +10,36 @@ docker compose up -d
 
 **Notes:**
 
-- If you have another docker container running on port `8080`, you won't be able to start the service. You can list docker services you have running with `docker ps`, and stop all running containers with `docker stop $(docker ps -a -q)`
-- Right now, we only support running docker for Raspberry Pi (3, 4, 5) and Zero 2W, running 64-bit operating system. Consider the other method if you're on an older pi or are using 32 bit system. 
+- If you have another docker container running on port `8080`, you won't be able to start the service. You can list docker services you have running with:
+  ```bash
+  docker ps
+  ```
+  To stop all running containers, use:
+  ```bash
+  docker stop $(docker ps -a -q)
+  ```
+- Currently, we only support running Docker for Raspberry Pi (3, 4, 5) and Zero 2W, running a 64-bit operating system. Consider using the Python script method if you're on an older Pi or a 32-bit system.
 
-## Python script
+## Python Script
 
-If you are using python script, make sure that the current backend code is not running. 
+If you are using the Python script method, ensure that the current backend code is not running before updating.
+
+### Stop the Running Service
+If you have set up the script to run as a systemd service, stop it first:
+```bash
+sudo systemctl stop dune-weaver
+```
+
+### Update and Restart the Script
+
 
 ```bash
 cd dune-weaver
 git pull
 python app.py
+```
+
+After updating, restart the systemd service:
+```bash
+sudo systemctl start dune-weaver
 ```
