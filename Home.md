@@ -1,4 +1,3 @@
-## Machines Overview
 The Dune Weaver comes in two versions:
 
 1. **Small Version (Mini Dune Weaver)**:
