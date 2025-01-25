@@ -22,6 +22,12 @@ Depending on your hardware, select the appropriate board in the Arduino IDE:
 3. Select the correct port under **Tools > Port** (e.g., `COM4` on Windows, `/dev/ttyUSB1` on Linux/Mac).
 4. Set the baud rate to **115200** under **Tools > Upload Speed**.
 
+## Install the required library
+
+- Open Arduino IDE.
+- Go to Sketch > Include Library > Manage Libraries.
+- Search for AccelStepper and install it.
+
 ## Flashing the Firmware
 
 ### For Arduino UNO:
