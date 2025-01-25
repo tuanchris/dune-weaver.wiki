@@ -4,6 +4,12 @@ This guide provides instructions on how to flash firmware to your device using t
 - Install [Arduino IDE](https://www.arduino.cc/en/software)
 - Connect your board (Arduino UNO or ESP32 Dev Module) to your computer via USB
 
+## Install the required library
+
+- Open Arduino IDE.
+- Go to Sketch > Include Library > Manage Libraries.
+- Search for AccelStepper and install it.
+
 ## Selecting the Right Board
 Depending on your hardware, select the appropriate board in the Arduino IDE:
 
@@ -21,12 +27,6 @@ Depending on your hardware, select the appropriate board in the Arduino IDE:
 2. Go to **Tools > Board > ESP32 Arduino** and select **ESP32 Dev Module**.
 3. Select the correct port under **Tools > Port** (e.g., `COM4` on Windows, `/dev/ttyUSB1` on Linux/Mac).
 4. Set the baud rate to **115200** under **Tools > Upload Speed**.
-
-## Install the required library
-
-- Open Arduino IDE.
-- Go to Sketch > Include Library > Manage Libraries.
-- Search for AccelStepper and install it.
 
 ## Flashing the Firmware
 
