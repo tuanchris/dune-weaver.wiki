@@ -3,7 +3,7 @@ There are two modes of deployment for backend code: **Docker** and **Python scri
 ## Supported Devices
 - Raspberry Pi 3, 4, 5
 - Raspberry Pi Zero 2W
-
+- Any other PC/Mac (Python script deployment only)
 ---
 
 ## Setting Up a Raspberry Pi
@@ -116,7 +116,7 @@ If you want to run the script manually without setting it up to start on boot, u
    python app.py
    ```
 
-### Start the Script on Boot
+### Start the Script on Boot (Linux based system)
 To ensure the script runs on startup, create a systemd service. If you change your username, substitute yours for pi below.
 
 1. Create a new service file:
