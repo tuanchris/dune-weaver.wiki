@@ -81,11 +81,11 @@ Instead of manually running Docker commands, use the provided `docker-compose.ym
    ```
 2. Run the service using Docker Compose:
    ```sh
-   docker-compose up -d
+   docker compose up -d
    ```
 3. To stop the service:
    ```sh
-   docker-compose down
+   docker compose down
    ```
 
 This method ensures that all necessary dependencies and configurations are managed automatically.
