@@ -1,3 +1,4 @@
+- [Project Home and info](https://github.com/tuanchris/dune-weaver)
 - [Deploying backend code](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code)
 - [Flashing Firmware Using Arduino IDE](https://github.com/tuanchris/dune-weaver/wiki/Flashing-Firmware-Using-Arduino-IDE)
 - [Troubleshooting](https://github.com/tuanchris/dune-weaver/wiki/Troubleshooting)
