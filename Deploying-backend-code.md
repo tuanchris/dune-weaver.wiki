@@ -188,6 +188,16 @@ To ensure the script runs on startup, create a systemd service:
    sudo systemctl status dune-weaver
    ```
 
+
+---
+
+## Accessing the Web UI
+
+Open up a browser on your phone or on your computer to access the web UI. 
+
+- If you run your backend on your computer, you can access the UI by going to `localhost:8080`.
+- If deployed onto a raspberry pi, the address should be `raspberry.local:8080` or `<raspberrypi_ip_address>:8080`
+
 ---
 
 ## Troubleshooting
@@ -196,3 +206,4 @@ If you encounter issues with the Docker deployment, check the logs:
 ```sh
 docker compose logs -f
 ```
+
