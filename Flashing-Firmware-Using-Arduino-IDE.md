@@ -17,7 +17,6 @@ Depending on your hardware, select the appropriate board in the Arduino IDE:
 1. Open Arduino IDE.
 2. Go to **Tools > Board > Arduino AVR Boards** and select **Arduino UNO**.
 3. Select the correct port under **Tools > Port** (e.g., `COM3` on Windows, `/dev/ttyUSB0` on Linux/Mac).
-4. Set the baud rate to **115200** under **Tools > Upload Speed**.
 
 ### For ESP32 Dev Module:
 1. Install the **ESP32 Board Support Package** if not already installed. You can do this via **Arduino IDE > Preferences** and adding the following URL under **Additional Board Manager URLs**:
