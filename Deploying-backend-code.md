@@ -152,43 +152,6 @@ To ensure the script runs on startup, create a systemd service. If you change yo
    sudo systemctl status dune-weaver
    ```
 
-#### Start the Script on Boot
-To ensure the script runs on startup, create a systemd service:
-
-1. Create a new service file:
-   ```sh
-   sudo nano /etc/systemd/system/dune-weaver.service
-   ```
-2. Add the following content:
-   ```ini
-   [Unit]
-   Description=Dune Weaver Backend
-   After=network.target
-
-   [Service]
-   ExecStart=/usr/bin/python3 /home/pi/dune-weaver/backend.py
-   WorkingDirectory=/home/pi/dune-weaver
-   Restart=always
-   User=pi
-   
-   [Install]
-   WantedBy=multi-user.target
-   ```
-3. Save the file and reload systemd:
-   ```sh
-   sudo systemctl daemon-reload
-   ```
-4. Enable and start the service:
-   ```sh
-   sudo systemctl enable dune-weaver
-   sudo systemctl start dune-weaver
-   ```
-5. To check the status of the service:
-   ```sh
-   sudo systemctl status dune-weaver
-   ```
-
-
 ---
 
 ## Accessing the Web UI
