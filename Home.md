@@ -5,3 +5,4 @@
 - [Troubleshooting](https://github.com/tuanchris/dune-weaver/wiki/Troubleshooting)
 - [Updating software](https://github.com/tuanchris/dune-weaver/wiki/Updating-software)
 - [Wiring](https://github.com/tuanchris/dune-weaver/wiki/Wiring)
+- [Selecting sand and ball](https://github.com/tuanchris/dune-weaver/wiki/Selecting-sand-and-ball)
