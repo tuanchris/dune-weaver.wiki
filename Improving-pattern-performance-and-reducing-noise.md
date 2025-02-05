@@ -62,6 +62,7 @@ Pros:
 Cons:
 - Wear Over Time: Since the ball slides and does not roll, over time, the bottom of the ball will be "sanded" off. 
 - Design Trade-Offs: When the magnetic ball wears, its bottom may become too wide, leading to much larger line. 
+- Increase noise: Compare to a rolling steel ball, using a sliding magnet ball will increase about 10-20% of the noise at first. This will go away after the bottom of the ball is "sanded" down a little bit. 
 
 ### Ball size
 - 5mm: too small and light and may cause wiggle (depending on your main magnet size as well) 
