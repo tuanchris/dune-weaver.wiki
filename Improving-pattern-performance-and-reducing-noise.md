@@ -12,7 +12,7 @@ Based on experimental observations and shared experiences:
 
 This guide discusses these factors in detail.
 
-## Materials: Baking Soda vs. 80–100 Mesh Sand
+## Baking Soda vs. 80–100 Mesh Sand
 
 Choosing between baking soda and 80–100 mesh sand affects how the ball interacts with the table surface.
 
