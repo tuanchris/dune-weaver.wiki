@@ -86,7 +86,7 @@ Cons:
 ## Tray/Base Considerations
 
 The Ombonad tray variations uses it as the sand bed. However, the tray’s thickness plays an important role:
-- Thick Tray Issues: A super thick tray may cause the ball to disconnect from the magnet, particularly at the perimeter when the radial arm bends downward due to gravity.
+- Thick Tray Issues: the thick OMBONAD tray may cause the ball to disconnect from the magnet, particularly at the perimeter when the radial arm bends downward due to gravity.
 - Line Crispness: Thicker bases reduce magnetic force, causing the ball to wiggle more. 
 
 If you encounter these issues, consider:
