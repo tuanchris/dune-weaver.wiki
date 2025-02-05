@@ -71,6 +71,15 @@ Cons:
 
 - 15mm: works fine, you won't lose resolution for using a bigger ball, but lines will be bigger. 
 
+Notice that the bottom of the magnet ball will be sanded more and more over time.
+
+![image](https://github.com/user-attachments/assets/a4b52207-1dc9-4877-83c6-d16df5a55352)
+
+You can try glueing a piece of foam to the bottom of the ball to avoid this (I have not tested myself)
+
+![image](https://github.com/user-attachments/assets/a3652375-e54d-439f-b468-2ab4677f4cc3)
+
+
 ## Faux Leather Enhancements
 
 ![image](https://github.com/user-attachments/assets/5961a02d-07e3-43c6-8d4a-600f502f44cf)
