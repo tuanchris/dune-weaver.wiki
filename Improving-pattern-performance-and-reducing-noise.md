@@ -6,8 +6,8 @@ Based on experimental observations and shared experiences:
 - Baking Soda: Use if you prefer a smoother base with less pronounced grain-related issues.
 ### Ball choice:
 - Magnetic Ball: Highly recommended when working with a thicker tray (OMBONAD), as long as you monitor wear over time. A slight bottom wear is desireable, but avoid excessive degradation.
-- Surface Treatment: Incorporate faux leather on the table surface to help “sink” the ball momentarily and reduce wiggling.
-- Calibration and Balance: Experiment with the amount of sand or baking soda, ball type, and magnetic strength. It’s a delicate balance—sometimes less sand or using a different ball can yield significant improvements.
+- Faux leather: Incorporate faux leather on the table surface to help “sink” the ball momentarily and reduce wiggling.
+- Optimization: Experiment with the amount of sand or baking soda, ball type, and magnetic strength. It’s a delicate balance—sometimes less sand or using a different ball can yield significant improvements.
 
 
 This guide discusses these factors in detail.
