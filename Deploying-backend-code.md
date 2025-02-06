@@ -98,20 +98,27 @@ For devices that do not support Docker or if you prefer a manual setup, you can 
 ### One-Time Running of the Script
 If you want to run the script manually without setting it up to start on boot, use the following commands:
 
-1. Install Python virtual environment:
+1. Clone and change directory:
+
+   ```sh
+   git clone https://github.com/tuanchris/dune-weaver
+   cd dune-weaver
+   ```
+
+2. Install Python virtual environment:
    ```sh
    sudo apt install python3-venv
    ```
-2. Create and activate a virtual environment:
+3. Create and activate a virtual environment:
    ```sh
    python3 -m venv .venv
    source .venv/bin/activate
    ```
-3. Install dependencies:
+4. Install dependencies:
    ```sh
    pip install -r requirements.txt
    ```
-4. Run the application:
+5. Run the application:
    ```sh
    python app.py
    ```
