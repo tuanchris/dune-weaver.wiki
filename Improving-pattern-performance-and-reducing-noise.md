@@ -53,7 +53,7 @@ A key issue noticed is that the ball sometimes “wiggle” around excessively. 
 ![8436324E-6432-4569-B269-016A8D6992E8_1_105_c](https://github.com/user-attachments/assets/80535a73-4ee5-4a25-9b68-3729030487e6)
 
 - Cause: The ball wiggles when it hits a relatively large grain of sand or baking soda on a hard surface.
-- Impact: This can lead to inconsistent paths or even disconnects from magnetic forces (if a magnetic ball is used).
+- Impact: This can lead to inconsistent paths or even disconnect the ball from the magnet (if a steel ball is used), especially at the outer edge where there's a small bending of the radial arm.
 
 ### Magnetic Ball Options
 
