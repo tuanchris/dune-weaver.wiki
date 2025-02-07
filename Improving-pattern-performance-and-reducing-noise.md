@@ -49,10 +49,16 @@ Cons:
 A key issue noticed is that the ball sometimes “wiggle” around excessively. This behavior can be mitigated through ball selection and additional modifications.
 
 ### Understanding Ball wiggling
+
+![8436324E-6432-4569-B269-016A8D6992E8_1_105_c](https://github.com/user-attachments/assets/80535a73-4ee5-4a25-9b68-3729030487e6)
+
 - Cause: The ball wiggles when it hits a relatively large grain of sand or baking soda on a hard surface.
 - Impact: This can lead to inconsistent paths or even disconnects from magnetic forces (if a magnetic ball is used).
 
 ### Magnetic Ball Options
+
+![60D4E9E6-C5A3-4612-8FF8-55D585809E53_1_105_c](https://github.com/user-attachments/assets/20b5ba46-e9b8-49b8-a8b0-7da315333caa)
+Significantly less wiggling with a magnetic ball
 
 Pros:
 - Enhanced Stability: A magnetic ball helps keep the ball in contact with the base—especially important with a thicker tray.
