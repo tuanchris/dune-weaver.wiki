@@ -58,6 +58,7 @@ A key issue noticed is that the ball sometimes “wiggle” around excessively. 
 ### Magnetic Ball Options
 
 ![60D4E9E6-C5A3-4612-8FF8-55D585809E53_1_105_c](https://github.com/user-attachments/assets/20b5ba46-e9b8-49b8-a8b0-7da315333caa)
+
 Significantly less wiggling with a magnetic ball
 
 Pros:
