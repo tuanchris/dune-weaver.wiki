@@ -1,1 +1,0 @@
-Assembly instructions
