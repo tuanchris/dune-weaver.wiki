@@ -43,7 +43,7 @@
 
 [TODO] update with instructions for mounting electronics
 
-- Assemble the enclosure around the wooden sand bad like so
+- Assemble the enclosure around the wooden sand bed like so
 
 ![image](https://github.com/user-attachments/assets/9e5afcf6-c1e4-4109-a3fd-0263f168b088)
 
