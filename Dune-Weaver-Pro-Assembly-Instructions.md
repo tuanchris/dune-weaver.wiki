@@ -17,6 +17,9 @@
 
 ![image](https://github.com/user-attachments/assets/5df54c41-e7d0-44ee-9167-399d83b1bf27)
 
+![image](https://github.com/user-attachments/assets/2165b5cb-1560-48aa-a514-d19d819a29b7)
+
+
 - Connect the motor cable, add the motors and secure the motors to the holder with 4 M3x10mm machine screw for each motor. Secure the motor with the aligner to the base with 2 M4x15mm self-tapping wood screws for each motor.
 
 ![image](https://github.com/user-attachments/assets/f0095b08-6669-40ff-b315-a1921edcba66)
