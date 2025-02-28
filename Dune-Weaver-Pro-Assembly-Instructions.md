@@ -54,5 +54,6 @@
 
 ## Electronics
 
-![image](https://github.com/user-attachments/assets/ac3d50e6-832e-4464-94d6-341837876e6f)
+![image](https://github.com/user-attachments/assets/b56e08c8-205a-4834-b979-bdd65702f78e)
+
 
