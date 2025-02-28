@@ -1,8 +1,19 @@
 ## Overview
 
+![419FB636-5ADE-4AA6-8E66-FB05D92CE5E1_1_105_c](https://github.com/user-attachments/assets/06ea67f4-1186-495f-86c4-60c9a6ab1f4c)
+
+
 Overview
 
-Dune-Weaver integrates with WLED, an open-source firmware for ESP8266/ESP32-based LED controllers, allowing automation of lighting effects. This guide walks you through:
+Dune-Weaver integrates with WLED, an open-source firmware for ESP8266/ESP32-based LED controllers, allowing automation of lighting effects. If you have WLED integration configured, your Dune Weaver will have the following light effects:
+
+- Loading effect when the table is booting up
+- Blinking green, signalling boot up completion 
+- Idle effect of your choosing (using WLED playlist or preset)
+- Playing effect of your choosing (using WLED playlist or preset)
+
+
+This guide walks you through:
 - Installing WLED on an ESP32
 - Wiring
 - Setting up WLED with Dune-Weaver
