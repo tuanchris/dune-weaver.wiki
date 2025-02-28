@@ -5,7 +5,9 @@
 
 Overview
 
-Dune-Weaver integrates with WLED, an open-source firmware for ESP8266/ESP32-based LED controllers, allowing automation of lighting effects. If you have WLED integration configured, your Dune Weaver will have the following light effects:
+Dune-Weaver integrates with WLED, an open-source firmware for ESP8266/ESP32-based LED controllers, allowing automation of lighting effects. You would need a separate ESP32 to control your addressable LED. 
+
+If you have WLED integration configured, your Dune Weaver will have the following light effects:
 
 - Loading effect when the table is booting up
 - Blinking green, signalling boot up completion 
