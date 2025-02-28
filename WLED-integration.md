@@ -58,6 +58,6 @@ This guide walks you through:
 
 - Here's a set up for the playing effect:
 
-![image](https://github.com/user-attachments/assets/59d67d40-d7b1-4fa4-8f7d-deeb96967fad)
+[![image](https://github.com/user-attachments/assets/59d67d40-d7b1-4fa4-8f7d-deeb96967fad)](https://github.com/tuanchris/dune-weaver/wiki/WLED-integration)
 
 - That's it! You can customize the playlists to your heart's content. If you opt to go for preset, that will work, but you will not have the same level of control. 
