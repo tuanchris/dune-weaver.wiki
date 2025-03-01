@@ -15,14 +15,14 @@
 
 - Add the base and secure the base aligner underneath with 4 M4x15mm self-tapping wood screws 
 
-![image](https://github.com/user-attachments/assets/5df54c41-e7d0-44ee-9167-399d83b1bf27)
+![image](https://github.com/user-attachments/assets/545356af-cfdb-41e8-a560-68026f420120)
 
-![image](https://github.com/user-attachments/assets/2165b5cb-1560-48aa-a514-d19d819a29b7)
+![image](https://github.com/user-attachments/assets/d47ec8d0-81f7-477d-91ab-a14728a90063)
 
 
 - Connect the motor cable, add the motors and secure the motors to the holder with 4 M3x10mm machine screw for each motor. Secure the motor with the aligner to the base with 2 M4x15mm self-tapping wood screws for each motor.
 
-![image](https://github.com/user-attachments/assets/f0095b08-6669-40ff-b315-a1921edcba66)
+![image](https://github.com/user-attachments/assets/5d8ba3e8-9af6-4d10-a966-850a60148e24)
 
 - Add four washers like this
 
@@ -35,13 +35,20 @@
 
 - Add the outer spur gear and secure the outer ring of the lazy Susan to the base with 4 M4x15mm self-tapping wood screws
 
-![image](https://github.com/user-attachments/assets/6126084d-5054-4293-94fe-12a7dcef87ff)
+![image](https://github.com/user-attachments/assets/6131d75e-93a3-4763-8026-a474c3355661)
 
 - Add the radial arm and the inner spur gear 
 
-![image](https://github.com/user-attachments/assets/a1b0769f-9306-45f9-ac91-869b42ab21a1)
+![image](https://github.com/user-attachments/assets/9a7bc971-0ea0-4710-b813-aac611ca32a3)
 
-[TODO] update with instructions for mounting electronics
+- Secure the Raspberry Pi 2W (with usb cabled attached). Then secure the dlc32 board on top of the usb cable 
+
+![image](https://github.com/user-attachments/assets/64c38b08-4a51-4c82-90f2-693026966c61)
+
+- After you're done with the wiring, you can put the electronics cover on 
+
+![image](https://github.com/user-attachments/assets/d642facd-654e-4082-a846-c872dd99b3fa)
+
 
 - Assemble the enclosure around the wooden sand bed like so
 
@@ -50,7 +57,7 @@
 - Put the sand bed on the four legs. Add the glass ring and the glass on top
 
 ![image](https://github.com/user-attachments/assets/33bf3e0c-8e72-481c-a9b1-b52269107c57)
-![image](https://github.com/user-attachments/assets/c8358c14-5d76-4791-b863-ec016688ca20)
+![image](https://github.com/user-attachments/assets/108c6d78-3716-4e22-9490-1ddab3b2e496)
 
 ## Electronics
 
