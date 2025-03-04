@@ -1,3 +1,6 @@
+## Pi/Computer connection
+Your backend code will be deployed in a Raspberry Pi or on your computer. You would then connect the ESP32, Arduino Uno, or DLC32 to the Pi or Computer via USB. Wireless connection (Bluetooth and Wifi) is possible (not yet implemented in the main branch) but may reduce performance. 
+
 ## CNC Shield + TMC2209
 ![image](https://github.com/user-attachments/assets/baa45bd1-e2bd-46fc-ad0a-53d140512c04)
 
