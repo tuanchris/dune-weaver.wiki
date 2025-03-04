@@ -63,5 +63,8 @@
 
 ![image](https://github.com/user-attachments/assets/173faf3c-8640-4aaa-bfed-4383ebb3fb1e)
 
+With this design, I use a single 12V 5A to power everything. Whether or not you can use the same power supply depends on the LED that you choose. My LED is 12V WS2815 60 LEDs/m. If you have more LEDs/m, you may need to increase the power supply's current.
+
+I use Duponts wires to power the Pi Zero 2W, and ESP32 board. These wires are known to cause a lot of problems, so after confirming everything works, you can consider soldering the connections in. 
 
 
