@@ -41,7 +41,7 @@
 
 ![image](https://github.com/user-attachments/assets/9a7bc971-0ea0-4710-b813-aac611ca32a3)
 
-- Secure the Raspberry Pi 2W (with usb cabled attached). Then secure the dlc32 board on top of the usb cable 
+- Secure the Raspberry Pi 2W (with usb cabled attached). Then secure the dlc32 board on top of the usb cable. You'd want to stop here and move on to [Electronics](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Pro-Assembly-Instructions#electronics) to make sure everything is working, before moving on with the wiring. 
 
 ![image](https://github.com/user-attachments/assets/64c38b08-4a51-4c82-90f2-693026966c61)
 
