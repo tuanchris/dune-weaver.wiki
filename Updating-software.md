@@ -35,6 +35,7 @@ sudo systemctl stop dune-weaver
 
 ```bash
 cd dune-weaver
+pip install - requirements.txt
 git pull
 python app.py
 ```
