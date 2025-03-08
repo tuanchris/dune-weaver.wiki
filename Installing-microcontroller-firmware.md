@@ -1,1 +1,14 @@
-WIP 
+## Fluidnc install (DW Mini, DW Pro, DW with DLC32)
+
+- Installing fluidnc is super easy. To start, go to the following address using Chrome: https://installer.fluidnc.com
+- Click Connect and select the serial port for your Dune Weaver. Then follow the instructions. (you may have to press or hold down the boot button)
+- **IMPROTANT**: If you are installing for the mini, you must use v3.8.3. Unipolar motor support is removed after this version. If you're using a DLC32 board or an ESP32, you can use the latest version. 
+- If you plan to use wifi or Bluetooth (you must choose one), you can choose the corresponding version. Bluetooth works right out of the box, since it's serial connection. You only need to connect the host device (your computer or the pi) to the esp32/dlc32 board using Bluetooth and the serial port should show up. Wifi connection is implemented, but not optimized, so it's disabled by default for now. 
+- After installing the firmware, go to File browser, and upload the corresponding config for your table. The config can be found in the `firmware` folder in the root directory of this repo. After that, restart the board. 
+![image](https://github.com/user-attachments/assets/7f744455-5174-4a9a-993e-f86622866713)
+- Go to terminal and confirm the following: 
+  - Send command `$J=G91 G21 Y5 F100.0`, the ball should move outwards
+  - Send command `$J=G91 G21 X5 F100.0`, the ball should move clockwise
+  - If these are not correct, you must revert the direction to make the table work. With the mini, you can swap pin 1-3 or 2-4 to reverse the direction. With the dlc32, you can go to the config and select the corresponding axis to do that. You would want to toggle the invert box for the direction pin
+
+![image](https://github.com/user-attachments/assets/ef0e9124-5578-4274-bb57-6385b4daea20)
