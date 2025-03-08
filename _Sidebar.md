@@ -15,5 +15,5 @@
 ## [Dune Weaver Pro](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Pro)
 - [BOM](https://github.com/tuanchris/dune-weaver/wiki/DW-Pro-%E2%80%90-BOM)
 - [Assembly instructions](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Pro-Assembly-Instructions)
-- [Software](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code)
 - [Firmware](https://github.com/tuanchris/dune-weaver/wiki/Installing-microcontroller-firmware)
+- [Software](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code)
