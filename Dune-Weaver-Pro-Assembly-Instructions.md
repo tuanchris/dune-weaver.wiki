@@ -59,12 +59,17 @@
 ![image](https://github.com/user-attachments/assets/33bf3e0c-8e72-481c-a9b1-b52269107c57)
 ![image](https://github.com/user-attachments/assets/108c6d78-3716-4e22-9490-1ddab3b2e496)
 
-## Electronics
+## Wiring
 
 ![image](https://github.com/user-attachments/assets/173faf3c-8640-4aaa-bfed-4383ebb3fb1e)
 
-With this design, I use a single 12V 5A to power everything. Whether or not you can use the same power supply depends on the LED that you choose. My LED is 12V WS2815 60 LEDs/m. If you have more LEDs/m, you may need to increase the power supply's current.
-
-I use Duponts wires to power the Pi Zero 2W, and ESP32 board. These wires are known to cause a lot of problems, so after confirming everything works, you can consider soldering the connections in. 
-
+- With this design, I use a single 12V 5A to power everything. Whether or not you can use the same power supply depends on the LED that you choose. My LED is 12V WS2815 60 LEDs/m. If you have more LEDs/m, you may need to increase the power supply's current.
+- I use Duponts wires to power the Pi Zero 2W, and ESP32 board. These wires are known to cause a lot of problems, so after confirming everything works, you can consider soldering the connections in. 
+- Confirm that all electronics work first, before you put everything in place.
+- Connect the power cable to the female 12V plug and run the power wires through the steel tube
+![F40CD8AA-4426-4F24-A531-BF897C314440_4_5005_c](https://github.com/user-attachments/assets/99adc955-2e15-48c7-9777-24906e2f9e8b)
+- Refer to the wiring diagram, create a plug here so that we can take off the LED when taking off the table top
+![9845BDBD-2C14-486D-9744-4D2E84227B5F_1_102_o](https://github.com/user-attachments/assets/71b1e2d3-2f55-4671-9b2e-ea05acb14535)
+- The green cable is the data cable, will be connected to pin 16 on the ESP32 
+![203DE44B-2DC4-4856-8BA0-BEB30C1BE114_1_102_o](https://github.com/user-attachments/assets/84ededdb-d60f-48a4-9343-027cbf334ed7)
 
