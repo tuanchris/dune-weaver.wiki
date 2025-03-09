@@ -1,0 +1,6 @@
+- Print the enclosure last, starting with the base and the gears
+- Confirm the distance of the screw holes of your lazy Susan first before printing the base and the angular gear. Let me know if yours is a bit off and I can make adjustment
+- Use a smooth plate for the radial arm for the best result. The radial arm and the gears should be printed with 0.12mm layer height for minimal friction caused by layer lines.
+- There's a pause after printing the calibrations for two plates: angular gear and radial arm. Remove the calibration lines and continue to print.
+- After confirming the electronics works, move on to print the enclosure. 
+- Use a smooth plate or an effect plate to print the LED Cover
