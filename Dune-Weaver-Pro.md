@@ -1,5 +1,9 @@
+Hi everyone, I'm so excited that you're setting out to build this project. I had a ton of fun building this from the ground up, and I hope you do too. 
+
+Please start by checking out the Bill of Materials (BOM) and order the relevant parts. Next up, please assemble the motors into the base, work on the Software and Firmware and make sure everything works before moving on to to the Assembly Instructions. Last but not least, check out the WLED install guide. 
+
 - [BOM](https://github.com/tuanchris/dune-weaver/wiki/DW-Pro-%E2%80%90-BOM)
-- [Assembly instructions](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Pro-Assembly-Instructions)
 - [Firmware](https://github.com/tuanchris/dune-weaver/wiki/Installing-microcontroller-firmware)
 - [Software](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code)
-
+- [Assembly instructions](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Pro-Assembly-Instructions)
+- [WLED](https://github.com/tuanchris/dune-weaver/wiki/WLED-integration)
