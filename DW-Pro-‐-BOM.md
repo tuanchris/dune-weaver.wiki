@@ -1,4 +1,7 @@
 ## Official/Canada BOM
+
+The VITTSJÖ is a super popular table, so you may be able to find a 2nd hand deal from FB marketplace or similar. 
+
 Price: 2025-03-04
 
 ### Parts
