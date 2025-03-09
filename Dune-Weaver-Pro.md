@@ -5,6 +5,7 @@ Please start by checking out the Bill of Materials (BOM) and order the relevant 
 If you have any questions or feedback, please use the #qna-dune-weaver-pro channel in our [Discord](https://discord.gg/RWJakERneH). Good luck and have fun!  
 
 - [BOM](https://github.com/tuanchris/dune-weaver/wiki/DW-Pro-%E2%80%90-BOM)
+- [Printing instructions](https://github.com/tuanchris/dune-weaver/wiki/DWP-%E2%80%90-Printing-instructions)
 - [Firmware](https://github.com/tuanchris/dune-weaver/wiki/Installing-microcontroller-firmware)
 - [Software](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code)
 - [Assembly instructions](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Pro-Assembly-Instructions)
