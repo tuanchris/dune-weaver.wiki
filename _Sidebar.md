@@ -17,3 +17,4 @@
 - [Assembly instructions](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Pro-Assembly-Instructions)
 - [Firmware](https://github.com/tuanchris/dune-weaver/wiki/Installing-microcontroller-firmware)
 - [Software](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code)
+- [WLED](https://github.com/tuanchris/dune-weaver/wiki/WLED-integration)
