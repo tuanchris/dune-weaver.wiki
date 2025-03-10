@@ -3,9 +3,7 @@
 ## General
 
 - [Polar kinematic](https://github.com/tuanchris/dune-weaver/wiki/Polar-kinematic-101)
-
 - [Firmware](https://github.com/tuanchris/dune-weaver/wiki/Installing-microcontroller-firmware)
-
 - [Deploying backend code](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code)
 - [Udating Software](https://github.com/tuanchris/dune-weaver/wiki/Updating-software)
 
