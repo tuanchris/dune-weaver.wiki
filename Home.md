@@ -1,6 +1,7 @@
 ## [Home](https://github.com/tuanchris/dune-weaver/wiki)
 
-Welcome to the Dune Weaver project! Please follow the steps in the `General` section below to deploy the Dune Weaver software.
+Welcome to the Dune Weaver project! Please follow the steps in the `Installing microcontroller firmware` and 
+`Deploying backend code` linked below to deploy the Dune Weaver software.
 
 ## General
 
