@@ -1,3 +1,5 @@
+Starting from v2.0, the Dune Weaver software moved away from custom firmware to using fluidnc. 
+
 ## Fluidnc install (DW Mini, DW Pro, DW with DLC32)
 
 - Installing fluidnc is super easy. To start, go to the following address using Chrome: https://installer.fluidnc.com
