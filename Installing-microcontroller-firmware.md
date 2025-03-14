@@ -4,8 +4,7 @@ Starting from v2.0, the Dune Weaver software moved away from custom firmware to 
 
 - Installing fluidnc is super easy. To start, go to the following address using Chrome: https://installer.fluidnc.com
 - Click Connect and select the serial port for your Dune Weaver. Then follow the instructions. (you may have to press or hold down the boot button)
-- **IMPROTANT**: If you are installing for the mini, you must use v3.8.3. Unipolar motor support is removed after this version. If you're using a DLC32 board or an ESP32, you can use the latest version.
-
+- IMPROTANT: Since the mini uses unipolar motors, which support was removed from fluidnc after v3.8.3, you'd need to use v3.8.3 for the Mini Dune Weaver. Any other tables would use bipolar motors and you can use the latest version.
 - **IMPROTANT**: If you’re using DLC32 board, make sure all switches labeled 1, 2, 3 are off for both x and y axis 
 - If you plan to use wifi or Bluetooth (you must choose one), you can choose the corresponding version. Bluetooth works right out of the box, since it's serial connection. You only need to connect the host device (your computer or the pi) to the esp32/dlc32 board using Bluetooth and the serial port should show up. Wifi connection is implemented, but not optimized, so it's disabled by default for now. 
 - After installing the firmware, go to File browser, and upload the corresponding config for your table. The config can be found in the `firmware` folder in the root directory of this repo. After that, restart the board. 
