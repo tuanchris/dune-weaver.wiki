@@ -1,4 +1,6 @@
-## [Home](https://github.com/tuanchris/dune-weaver/wiki) 
+## [Home](https://github.com/tuanchris/dune-weaver/wiki)
+
+Welcome to the Dune Weaver project! Please follow the steps in the `General` section below to deploy the Dune Weaver software.
 
 ## General
 
