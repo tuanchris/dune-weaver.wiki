@@ -15,3 +15,27 @@ Starting from v2.0, the Dune Weaver software moved away from custom firmware to 
   - If these are not correct, you must revert the direction to make the table work. With the mini, you can swap pin 1-3 or 2-4 to reverse the direction. With the dlc32, you can go to the config and select the corresponding axis to do that. You would want to toggle the invert box for the direction pin. After that, restart the board. 
 
 ![image](https://github.com/user-attachments/assets/ef0e9124-5578-4274-bb57-6385b4daea20)
+
+## grbl install (Dune Weaver with Arduino and CNC Shield)
+- Install grbl following instructions [here](https://www.instructables.com/How-to-Installuse-GRBL-With-Your-Cnc-Machine/). If you cannot add a zip library, you can manually copy the grbl folder (inside the unzipped folder) to where Arduino stores your libraries. On my mac, it's `~/Documents/Arduino/libraries`
+- Change the following settings with serial monitor. Just type each line into the console and confirm with $$
+
+```
+$3=2
+$22=0
+$100=320
+$101=287
+$110=900
+$111=3000
+$120=30
+$121=30
+$131=10
+```
+- Go to serial monitor and confirm the following: 
+  - Send command `$J=G91 G21 Y5 F100.0`, the ball should move outwards
+  - Send command `$J=G91 G21 X5 F100.0`, the ball should move clockwise
+  - If these are not correct, you must revert the direction to make the table work. Simply reverse the motor cable (at the shield) for the relevant motor. 
+
+## Sensorless homing
+
+Sensorless homing is complicated and does not work reliably. If you're interested in trying it out, please search our Discord for more information. 
