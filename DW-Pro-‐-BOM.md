@@ -11,7 +11,7 @@ Price: 2025-03-04
 - 6 inch lazy susan (round) - $22.49 - https://a.co/d/2Oa9MSw
 - Raspberry Pi Zero 2W - $25.45 - https://www.pishop.ca/product/raspberry-pi-zero-2-w-with-header/
 - IKEA VITTSJÖ table x1 - $69.99 - https://www.ikea.com/ca/en/p/vittsjoe-coffee-table-black-brown-glass-80213309/
-- 15x3mm N52 magnet - $22 - https://a.co/d/1iVqP2w
+- 20x2mm N52 magnet - $22 - https://a.co/d/f8qXCbv
 - 10mm magnet ball - $5.33 - https://www.aliexpress.com/item/1005003648972148.html
 - ESP32 - $9.33 -  https://a.co/d/cyxkhWf
 - LED 5m 60 IP30 - $13.08 - https://www.aliexpress.com/item/1005004289391906.html
