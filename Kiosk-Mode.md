@@ -96,7 +96,7 @@ Setup any Dune Weaver to run a preset "kiosk" playlist automatically upon startu
    ```
 3. Edit `playlists.json`
    ```sh
-   nano playlists.json
+   sudo nano playlists.json
    ```
 4. Add the following, then press `ctrl+X` then `y` and `enter`
    ```sh
