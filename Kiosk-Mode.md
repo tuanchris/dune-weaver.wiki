@@ -58,7 +58,7 @@ Setup any Dune Weaver to run a preset "kiosk" playlist automatically upon startu
    ```sh
    sudo nano /etc/systemd/system/start-playlist.service
    ```
-6. Add the following: (change "pi" to device name)
+6. Add the following: (change "pi" to device name) then press `ctrl+X` then `y` and `enter`
    ```sh
       [Unit]
    Description=Start Playlist on Boot
@@ -84,5 +84,73 @@ Setup any Dune Weaver to run a preset "kiosk" playlist automatically upon startu
    ```
 2. Create a playlist named "kiosk"
 3. Choose patterns and add to "kiosk" playlist. These patterns will be played by `start_playlist.py`
+
+### Example "kiosk" playlist
+1. Open a terminal and connect to Pi via SSH: (replace "pi" with your device name)
+   ```sh
+   ssh pi@raspberrypi.local
+   ```
+2. Navigate to `dune-weaver`
+   ```sh
+   cd dune-weaver
+   ```
+3. Edit `playlists.json`
+   ```sh
+   nano playlists.json
+   ```
+4. Add the following, then press `ctrl+X` then `y` and `enter`
+   ```sh
+      "kiosk": [
+       "0-0-rotating-hearts.thr",
+       "0-1-hubcap.thr",
+       "03 pnuttrellis (E) (N N).thr",
+       "1-0-spirograph-medallion.thr",
+       "13b Battlesbury (C C).thr",
+       "6_sided_polygon.thr",
+       "AcklingDykeDorset 6-4-2018.thr",
+       "atwood-quote.thr",
+       "BucklandDownDorset 5-26-2018.thr",
+       "Butterfly.thr",
+       "chartres_labyrinthe.thr",
+       "circle-packer-rings.thr",
+       "CleyHill 7-18-2017.thr",
+       "dither_cells.thr",
+       "dither_eccentricerase.thr",
+       "dither_hypnogrid.thr",
+       "dither_sisinfturn.thr",
+       "dither_strangthang.thr",
+       "dither_tri4.thr",
+       "dither_yinyang.thr",
+       "dune_weaver.thr",
+       "even_sparser_sawtooth.thr",
+       "fancy-tiles.thr",
+       "feather.thr",
+       "Hampton-on-Lucy 8-8-2015.thr",
+       "HamptonHillsCross 2-18-2015.thr",
+       "hero_11loop2.thr",
+       "hero_13wave1.thr",
+       "hero_5loop1.thr",
+       "hero_9wave2.thr",
+       "hexagoner (1).thr",
+       "Hosta.thr",
+       "LiddingtonCastle 6-24-2001.thr",
+       "LongwoodWarrenHants 7-10-2018.thr",
+       "MilkHill 7-8-2011.thr",
+       "mountain.thr",
+       "Muncombe Hill 7-14-2018.thr",
+       "noise-cell.thr",
+       "noise-star-reversible.thr",
+       "Petalar.thr",
+       "rose_2.thr",
+       "SineVsBezier2.thr",
+       "Spiral6.thr",
+       "SpiralBezier (1).thr",
+       "SpiralGyrations-2.thr",
+       "square_erase2.thr",
+       "StarryNight.thr",
+       "SwoopyRadiance.thr"
+     ]
+   ```
+5. Reload `raspberrypi.local:8080` verify "kiosk" playlist. (replace "raspberrypi" with device location name)
 
 Test by powering off the Pi and powering back on. After startup and homing sequence is complete the "kiosk" playlist should begin to play.
