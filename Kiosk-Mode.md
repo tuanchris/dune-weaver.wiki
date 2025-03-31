@@ -2,7 +2,7 @@ Setup any Dune Weaver to run a preset "kiosk" playlist automatically upon startu
 
 ### Setup `start_playlist.py`
 
-1. Open a terminal and connect to Pi via SSH: (replace "pi" with your device name)
+1. Open terminal and connect to Pi via SSH: (replace "pi" with your device name)
    ```sh
    ssh pi@raspberrypi.local
    ```
@@ -77,7 +77,7 @@ Setup any Dune Weaver to run a preset "kiosk" playlist automatically upon startu
    sudo systemctl enable start-playlist.service
    sudo systemctl start start-playlist.service
    ```
-### Configuring the "kiosk" playlist
+### Configuring the "kiosk" Playlist Using Web UI
 1. Power on Pi and load into web UI: (replace "raspberrypi" with device location name)
    ```sh
    raspberrypi.local:8080
@@ -85,8 +85,8 @@ Setup any Dune Weaver to run a preset "kiosk" playlist automatically upon startu
 2. Create a playlist named "kiosk"
 3. Choose patterns and add to "kiosk" playlist. These patterns will be played by `start_playlist.py`
 
-### Example "kiosk" playlist
-1. Open a terminal and connect to Pi via SSH: (replace "pi" with your device name)
+### Example "kiosk" Playlist via SSH
+1. Open terminal and connect to Pi via SSH: (replace "pi" with your device name)
    ```sh
    ssh pi@raspberrypi.local
    ```
