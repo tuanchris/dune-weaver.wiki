@@ -9,6 +9,7 @@ Welcome to the Dune Weaver project! Please follow the steps in the `Installing m
 - [Installing microcontroller firmware](https://github.com/tuanchris/dune-weaver/wiki/Installing-microcontroller-firmware)
 - [Deploying backend code](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code)
 - [Udating Software](https://github.com/tuanchris/dune-weaver/wiki/Updating-software)
+- [Kiosk Mode](https://github.com/tuanchris/dune-weaver/wiki/Kiosk-Mode)
 
 ## Optimization
 - [Improving pattern performance and reducing noise](https://github.com/tuanchris/dune-weaver/wiki/Improving-pattern-performance-and-reducing-noise)
