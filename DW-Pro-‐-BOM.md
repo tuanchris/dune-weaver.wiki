@@ -8,8 +8,10 @@ Price: 2025-03-04
 - DLC32 board x1 - $24.79 - https://www.aliexpress.com/item/1005003183498253.html
 - TMC2209 drivers x2 - $11.38 - https://www.aliexpress.com/item/33028050145.html
 - Nema 17 42-23 motors x2 - $17.98 - https://www.aliexpress.com/item/1005003874936862.html
-- 6 inch lazy susan (round) - $22.49 - https://a.co/d/2Oa9MSw
+- ~~6 inch lazy susan (round) - $22.49 - https://a.co/d/2Oa9MSw~~
+- uxcell 6816-2RS Deep Groove Ball Bearing 80x100x10mm - $21.29 - https://a.co/d/aQU2V6x
 - Raspberry Pi Zero 2W - $25.45 - https://www.pishop.ca/product/raspberry-pi-zero-2-w-with-header/
+- Raspberry Pi Zero Adapter Kit - $7.95 - https://www.pishop.ca/product/raspberry-pi-zero-adapter-kit/?searchid=0
 - IKEA VITTSJÖ table x1 - $69.99 - https://www.ikea.com/ca/en/p/vittsjoe-coffee-table-black-brown-glass-80213309/
 - 20x2mm N52 magnet - $22 - https://a.co/d/f8qXCbv
 - 10mm magnet ball - $5.33 - https://www.aliexpress.com/item/1005003648972148.html
@@ -22,6 +24,8 @@ Price: 2025-03-04
 - Wires - $22 - https://a.co/d/fkTxFJp
 - Dupont jumpers - $12.99 - https://a.co/d/072jy20
 - 12V 5A power source - $16.19 - https://a.co/d/fbsuQOn
+- 14x M4x15mm self tapping wood screws
+- 8 M3x10mm self taping screws
 
 ### Tools
 - Soldering Kit - $25.99 - https://a.co/d/0o1OLtU
@@ -35,8 +39,9 @@ Price: 2025-03-04
 - DLC32 board (1) - $27 - https://amzn.to/3XtUHfL
 - TMC2209 drivers (one 2 pack) - $14 (2 pack) - https://amzn.to/4imOqKW
 - Nema 17 42-23 motors (one 3 pack) - $24 (3 pack) -  https://amzn.to/4koHRcu
-- 6” Lazy Susan (round) (1) - $15 - https://amzn.to/4ksy6tS
-- Raspberry Pi Zero 2W (1) - $28 - https://amzn.to/4boHPNT 
+- ~~6” Lazy Susan (round) (1) - $15 - https://amzn.to/4ksy6tS~~
+- uxcell 6816-2RS Deep Groove Ball Bearing 80x100x10mm - $14.09 - https://a.co/d/2z0niqL
+- Raspberry Pi Zero 2W (1) - $28 - https://a.co/d/7PkMKwD
 - IKEA VITTSJÖ table (1) - $80 - https://www.ikea.com/us/en/p/vittsjoe-coffee-table-black-brown-glass-80213309/
 - N52 Disc Magnets (one pack) - 19x3mm - $24 - https://amzn.to/3Dkzi1Q
 - 10mm magnet ball - $5.33 - https://www.aliexpress.com/item/1005003648972148.html
@@ -48,6 +53,8 @@ Price: 2025-03-04
 - 32GB Micro SD Card (one pack) - $16 - https://amzn.to/41pSL9t
 - Project 22 AWG Wire - $20 - https://amzn.to/4ipjvgX
 - Dupont Jumper Cables (one pack) - $7 - https://amzn.to/43o3ljY
+- 14x M4x15mm self tapping wood screws
+- 8 M3x10mm self taping screws
 - Power (choose one) 
   - 12v 10a power supply (internal) - $17 - https://amzn.to/4bzlpcF
   - 12v 5a power supply (external) - $16 - https://amzn.to/3QQeuCq
@@ -65,8 +72,9 @@ Price: 2025-03-04
 - DLC32 board x1 - 17.96$ - https://www.aliexpress.com/item/1005007372037504.html - Color :"SUIT 1"
 - TMC2209 drivers x2 - US $7.71 - https://www.aliexpress.com/item/33028050145.html
 - Nema 17 42-23 motors x2 - US $11.60 - https://www.aliexpress.com/item/1005003874936862.html - Color: "With XH-2.54"
-- 6 inch lazy susan (round) - US $8.64 - https://www.aliexpress.com/item/1005007254824416.html - Color: "6in"
-- Raspberry Pi Zero 2W - US $27.92 - https://www.aliexpress.com/item/1005005792181612.html- Bundle: RPi Zero 2W
+- ~~6 inch lazy susan (round) - US $8.64 - https://www.aliexpress.com/item/1005007254824416.html - Color: "6in"~~
+- uxcell 6816-2RS Deep Groove Ball Bearing 80x100x10mm - $7.01 - https://www.aliexpress.com/item/32870692686.html
+- Raspberry Pi Zero 2W - US $27.92 - https://www.aliexpress.com/item/1005007524151459.html - Bundle: Zero W B Package
 - 15x3mm N52 magnet - US $3.94 - https://www.aliexpress.com/item/1005004921347672.html - Size: "15x3 Hole 4mm"
 - 10mm magnet ball - US $3.02 - https://www.aliexpress.com/item/1005003648972148.html - Metal color: "10mm"
 - ESP-WROOM-32 - US $4.01 - https://www.aliexpress.com/item/1005007464751915.html - Color: "30P CH340C TYPE-C"
@@ -74,6 +82,9 @@ Price: 2025-03-04
 - 12V power jacks - US $1.13 - https://www.aliexpress.com/item/1005005350930333.html
 - Wires - 22 AWG 60m - US $21.14 - https://www.aliexpress.com/item/33016312056.html - Specification: "22 AWG 60m"
 - Dupont jumpers - US $2.90 - https://www.aliexpress.com/item/1005007791660521.html - Color: "20cm 3kinds 120pcs"
+- 14x M4x15mm self tapping wood screws
+- 8 M3x10mm self taping screws
+
 
 ### Euro part :
 
