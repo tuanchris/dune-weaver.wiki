@@ -15,22 +15,19 @@
 
 ![image](https://github.com/user-attachments/assets/5d8ba3e8-9af6-4d10-a966-850a60148e24)
 
-- Add four washers like this
+- Add the bearing to the outer bearing holder like so. Secure with M4 set screws or scale the model for a tight press fit. You can also use a dap of glue to hold the bearing in place.
+![image](https://github.com/user-attachments/assets/c8bbcad4-1e62-49d2-a1cb-50b41d516e98)
+- Add the inner bearing to the angular gear and glue it in place. Wait for the glue to completely dry.
+![image](https://github.com/user-attachments/assets/16aa368f-0e6f-4513-9ee1-00dffb58f412)
+- Press fit the angular gear to the bearing. Add set screws or glue to secure it in place. Make sure that the inner bearing moves when the angular gear moves.
+![image](https://github.com/user-attachments/assets/a04a6eb0-dc0a-43da-aa18-ab2e7c3e16a9)
+- Add the assembly to the base and secure with 4 M4x15mm self tapping screws. 
 
-![image](https://github.com/user-attachments/assets/375eadbd-8ecd-4771-8e88-1982f17f851f)
-
-
-- Secure the inner ring of the lazy Susan to the angular gear with 4 M4x15mm self-tapping wood screws
-
-![image](https://github.com/user-attachments/assets/fcc3c328-ee13-4ac9-8a64-62451946ff5d)
-
-- Add the outer spur gear and secure the outer ring of the lazy Susan to the base with 4 M4x15mm self-tapping wood screws
-
-![image](https://github.com/user-attachments/assets/6131d75e-93a3-4763-8026-a474c3355661)
+![image](https://github.com/user-attachments/assets/e729626f-c351-4b7e-93c9-75bf8c0e50aa)
 
 - Add the radial arm and the inner spur gear 
 
-![image](https://github.com/user-attachments/assets/9a7bc971-0ea0-4710-b813-aac611ca32a3)
+![image](https://github.com/user-attachments/assets/21bfc4c9-c47c-473d-84d3-2552d7d0a6c7)
 
 - Secure the Raspberry Pi 2W (with usb cabled attached). Then secure the dlc32 board on top of the usb cable. You'd want to stop here and move on to [Electronics](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Pro-Assembly-Instructions#electronics) to make sure everything is working, before moving on with the wiring. 
 
@@ -38,7 +35,7 @@
 
 - After you're done with the wiring, you can put the electronics cover on 
 
-![image](https://github.com/user-attachments/assets/d642facd-654e-4082-a846-c872dd99b3fa)
+![image](https://github.com/user-attachments/assets/93746c82-eaa0-4b40-94cd-cfe5cc83bfab)
 
 
 - Assemble the enclosure around the wooden sand bed like so
@@ -48,7 +45,7 @@
 - Put the sand bed on the four legs. Add the glass ring and the glass on top
 
 ![image](https://github.com/user-attachments/assets/33bf3e0c-8e72-481c-a9b1-b52269107c57)
-![image](https://github.com/user-attachments/assets/108c6d78-3716-4e22-9490-1ddab3b2e496)
+![image](https://github.com/user-attachments/assets/589836fd-76b5-4bd2-82b1-82da0a6350f6)
 
 ## Wiring
 
