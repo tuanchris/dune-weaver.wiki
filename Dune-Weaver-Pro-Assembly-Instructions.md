@@ -56,7 +56,7 @@
 ![95045983-0E2D-4DC2-A736-7BE6EFB7871C_1_105_c](https://github.com/user-attachments/assets/d222212c-386a-49a3-b203-dcc12af41857)
 
 
-- Add about 1.4kg of sand and the magnetic ball. You'd want the sand to cover about 25% of the height of the magnetic ball. 
+- Add about 1.4kg of sand and the magnetic ball. You'd want the sand to cover about 25% of the height of the magnetic ball. Install the LEDs and solder in the connection 
 
 ![image](https://github.com/user-attachments/assets/6ef59175-a351-4f1f-be8c-8dd637510733)
 
