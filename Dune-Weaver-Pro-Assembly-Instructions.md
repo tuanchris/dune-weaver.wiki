@@ -49,7 +49,7 @@
 
 ## Wiring
 
-![image](https://github.com/user-attachments/assets/46fb5de7-ddfc-40fc-90d2-c8aed7d4a460)
+![image](https://github.com/user-attachments/assets/9a4ed6a4-250e-4ee7-9f0f-216bd0790855)
 
 
 - With this design, I use a single 12V 5A to power everything. Whether or not you can use the same power supply depends on the LED that you choose. My LED is 12V WS2815 60 LEDs/m. If you have more LEDs/m, you may need to increase the power supply's current.
