@@ -51,6 +51,15 @@
 ![image](https://github.com/user-attachments/assets/c6350219-d969-490c-9e70-f98c872f2e81)
 ![image](https://github.com/user-attachments/assets/3cb00146-5c3f-4620-9a7c-565d4dc90d8d)
 
+- You may want to caulk the bottom of the sand bed to prevent sand from getting out
+
+![95045983-0E2D-4DC2-A736-7BE6EFB7871C_1_105_c](https://github.com/user-attachments/assets/d222212c-386a-49a3-b203-dcc12af41857)
+
+
+- Add about 1.4kg of sand and the magnetic ball. You'd want the sand to cover about 25% of the height of the magnetic ball. 
+
+![image](https://github.com/user-attachments/assets/6ef59175-a351-4f1f-be8c-8dd637510733)
+
 - Add the LED cover to the glass and put the glass ring on
 
 ![image](https://github.com/user-attachments/assets/8100716f-31ae-47d8-9166-26418c70dcdf)
@@ -63,7 +72,7 @@
 
 ## Wiring
 
-![image](https://github.com/user-attachments/assets/85f08e22-b60a-4811-b655-57ecbb092e2f)
+![image](https://github.com/user-attachments/assets/7e59134a-8e00-4460-bb7e-4e16c6b443ed)
 
 
 - With this design, I use a single 12V 5A to power everything. Whether or not you can use the same power supply depends on the LED that you choose. My LED is 12V WS2815 60 LEDs/m. If you have more LEDs/m, you may need to increase the power supply's current.
