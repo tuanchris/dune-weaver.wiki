@@ -37,19 +37,33 @@
 
 ![image](https://github.com/user-attachments/assets/93746c82-eaa0-4b40-94cd-cfe5cc83bfab)
 
+- Trace and cut out the EVA to the shape of the wooden base. You may add a dab of glue to the edge if your EVA foam curls up, but don't add too much glue. 
+
+![image](https://github.com/user-attachments/assets/07df0be2-7f2d-40ff-9f4b-2b26ffb54284)
+
+- Add the led wires 
+![image](https://github.com/user-attachments/assets/480323c1-0def-4306-abdb-f44bb7b20141)
+
 
 - Assemble the enclosure around the wooden sand bed like so
 
-![image](https://github.com/user-attachments/assets/9e5afcf6-c1e4-4109-a3fd-0263f168b088)
+![image](https://github.com/user-attachments/assets/e5a75def-2658-4d25-9a23-6ecb6af12f9a)
+![image](https://github.com/user-attachments/assets/c6350219-d969-490c-9e70-f98c872f2e81)
+![image](https://github.com/user-attachments/assets/3cb00146-5c3f-4620-9a7c-565d4dc90d8d)
 
-- Put the sand bed on the four legs. Add the glass ring and the glass on top
+- Add the LED cover to the glass and put the glass ring on
 
-![image](https://github.com/user-attachments/assets/33bf3e0c-8e72-481c-a9b1-b52269107c57)
-![image](https://github.com/user-attachments/assets/589836fd-76b5-4bd2-82b1-82da0a6350f6)
+![image](https://github.com/user-attachments/assets/8100716f-31ae-47d8-9166-26418c70dcdf)
+![image](https://github.com/user-attachments/assets/66017fd8-80eb-4e43-9ec0-c08af7163512)
+
+- Put the sand bed on the four legs. Add the glass ring with the glass on top
+
+![image](https://github.com/user-attachments/assets/5a8d648b-32f4-4a19-8cdc-b27947f5c820)
+
 
 ## Wiring
 
-![image](https://github.com/user-attachments/assets/9a4ed6a4-250e-4ee7-9f0f-216bd0790855)
+![image](https://github.com/user-attachments/assets/85f08e22-b60a-4811-b655-57ecbb092e2f)
 
 
 - With this design, I use a single 12V 5A to power everything. Whether or not you can use the same power supply depends on the LED that you choose. My LED is 12V WS2815 60 LEDs/m. If you have more LEDs/m, you may need to increase the power supply's current.
