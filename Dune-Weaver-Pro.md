@@ -1,4 +1,7 @@
-Check out my Assembly instructions on Youtube here: https://www.youtube.com/watch?v=nrPQD5zwBiU&t=723s
+Check out my Assembly instructions on Youtube here: 
+
+[![Assembly Instructions video](https://img.youtube.com/vi/nrPQD5zwBiU/0.jpg)](https://www.youtube.com/watch?v=nrPQD5zwBiU)
+
 
 Hi everyone, I'm so excited that you're setting out to build this project. I had a ton of fun building this from the ground up, and I hope you do too. 
 
