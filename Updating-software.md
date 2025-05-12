@@ -4,6 +4,7 @@ To update the software, run the following commands:
 
 ```bash
 cd dune-weaver
+git pull
 docker compose pull
 docker compose up -d
 ```
