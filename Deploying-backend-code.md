@@ -83,7 +83,10 @@ Instead of manually running Docker commands, use the provided `docker-compose.ym
    ```sh
    docker compose up -d
    ```
-3. To stop the service:
+3. Visit `<raspberrypi_ip_address>:8080` and confirm that the backend is up. If this succeeds, you DO NOT need to deploy the Python backend below!
+
+
+To stop the service:
    ```sh
    docker compose down
    ```
@@ -158,6 +161,8 @@ To ensure the script runs on startup, create a systemd service. If you change yo
    ```sh
    sudo systemctl status dune-weaver
    ```
+
+If you see `Failed to start dune-weaver.service - Dune Weaver Backend.`, chances are you deployed the Docker backend first, so the Python backend cannot start on the same port 8080. You only need to deploy Docker or Python! 
 
 ---
 
