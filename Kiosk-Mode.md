@@ -44,7 +44,7 @@ Setup any Dune Weaver to run a preset "kiosk" playlist automatically upon startu
        try:
            response = requests.post(RUN_PLAYLIST_URL, json=PLAYLIST_REQUEST_PAYLOAD, timeout=5)
            print(f"Playlist trigger response: {response.status_code} - {response.text}")
-        except requests.RequestException as e:
+       except requests.RequestException as e:
            print(f"Error triggering playlist: {e}")
    
    if __name__ == "__main__":
