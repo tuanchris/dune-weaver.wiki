@@ -45,3 +45,9 @@ After updating, restart the systemd service:
 ```bash
 sudo systemctl start dune-weaver
 ```
+
+You may have to do:
+```
+git fetch origin
+git reset --hard origin/main
+```
