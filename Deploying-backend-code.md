@@ -123,7 +123,7 @@ If you want to run the script manually without setting it up to start on boot, u
    ```
 5. Run the application:
    ```sh
-   python app.py
+   python main.py
    ```
 
 ### Start the Script on Boot (Linux based system)
@@ -140,7 +140,7 @@ To ensure the script runs on startup, create a systemd service. If you change yo
    After=network.target
 
    [Service]
-   ExecStart=/home/pi/dune-weaver/.venv/bin/python /home/pi/dune-weaver/app.py
+   ExecStart=/home/pi/dune-weaver/.venv/bin/python /home/pi/dune-weaver/main.py
    WorkingDirectory=/home/pi/dune-weaver
    Restart=always
    User=pi
