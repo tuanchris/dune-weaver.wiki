@@ -38,7 +38,7 @@ sudo systemctl stop dune-weaver
 cd dune-weaver
 pip install -r requirements.txt
 git pull
-python app.py
+python main.py
 ```
 
 After updating, restart the systemd service:
