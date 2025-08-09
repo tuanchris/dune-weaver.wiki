@@ -1,3 +1,13 @@
+## V3 update
+
+Before following the steps below, you may have to do:
+```
+git fetch origin
+git reset --hard origin/main
+```
+
+It's also a good idea to clear browser cache (cmd/ctrl + shift + r on Chrome)
+
 ## Docker Deployment
 
 To update the software, run the following commands:
@@ -46,8 +56,3 @@ After updating, restart the systemd service:
 sudo systemctl start dune-weaver
 ```
 
-You may have to do:
-```
-git fetch origin
-git reset --hard origin/main
-```
