@@ -76,7 +76,7 @@ Instead of manually running Docker commands, use the provided `docker-compose.ym
 
 1. Clone the Dune Weaver repository:
    ```sh
-   git clone https://github.com/tuanchris/dune-weaver
+   git clone https://github.com/tuanchris/dune-weaver --single-branch
    cd dune-weaver
    ```
 2. Run the service using Docker Compose:
@@ -104,7 +104,7 @@ If you want to run the script manually without setting it up to start on boot, u
 1. Clone and change directory:
 
    ```sh
-   git clone https://github.com/tuanchris/dune-weaver
+   git clone https://github.com/tuanchris/dune-weaver --single-branch
    cd dune-weaver
    ```
 
