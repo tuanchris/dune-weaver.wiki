@@ -14,7 +14,7 @@ To update the software, run the following commands:
 
 ```bash
 cd dune-weaver
-git pull
+git pull origin main
 docker compose pull
 docker compose up -d
 ```
