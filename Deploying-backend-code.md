@@ -164,6 +164,29 @@ To ensure the script runs on startup, create a systemd service. If you change yo
 
 If you see `Failed to start dune-weaver.service - Dune Weaver Backend.`, chances are you deployed the Docker backend first, so the Python backend cannot start on the same port 8080. You only need to deploy Docker or Python! 
 
+### Running on Windows
+1. Clone and change directory:
+
+   ```sh
+   git clone https://github.com/tuanchris/dune-weaver --single-branch
+   cd dune-weaver
+   ```
+2. Create and activate a virtual environment:
+   ```sh
+   python3 -m venv .venv
+   .venv\Scripts\activate.bat
+   ```
+4. Install dependencies:
+   ```sh
+   pip install -r requirements.txt
+   ```
+5. Run the application:
+   ```sh
+   python main.py
+   ```
+
+
+
 ---
 
 ## Accessing the Web UI
