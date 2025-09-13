@@ -1,3 +1,11 @@
+## Deprecated with [Auto-play on boot](https://github.com/tuanchris/dune-weaver/releases/tag/v3.2.1)
+Here's how to disable the old kiosk mode: 
+
+- If kiosk mode is running: `sudo systemctl stop start-playlist.service`
+- If it’s not running: `sudo systemctl disable start-playlist.service`
+
+
+## Old instructions
 Setup any Dune Weaver to run a preset "kiosk" playlist automatically upon startup or power loss. Kiosk Mode doesn't need WiFi, enabling playlist playback away from a home network. 
 
 ### Setup `start_playlist.py`
