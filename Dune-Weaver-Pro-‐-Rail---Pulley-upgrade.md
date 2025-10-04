@@ -27,3 +27,5 @@
 - Put the 500mm closed-loop belt in place and tension using the sliding slot for the outer motor. 
 
 - Measure and cut out enough belt to loop through the center pulley and two idlers. Tension and secure in place with the belt clamp and a m3x10 screw. 
+
+- Add the new assembly on top of the motor leg and secure it with the old electronics base. 
