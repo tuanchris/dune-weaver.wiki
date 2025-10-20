@@ -19,3 +19,5 @@
 - [Software](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code)
 - [Assembly instructions](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Pro-Assembly-Instructions)
 - [WLED](https://github.com/tuanchris/dune-weaver/wiki/WLED-integration)
+
+## [Dune Weaver Mini Pro](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Mini-Pro)
