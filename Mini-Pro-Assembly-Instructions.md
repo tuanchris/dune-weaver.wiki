@@ -52,11 +52,11 @@
 - Add the motor assembly and secure in place
 <img width="825" height="764" alt="image" src="https://github.com/user-attachments/assets/660a8b42-f814-4951-ae5e-2aa9287afd40" />
 
-- Now, you want to measure the distance from the top of the magnet ring to the top of the bowl in various places (center, fully extend in 4 directions) 
+- Now, you want to measure the distance from the top of the magnet ring to the top of the bowl in various places (center, fully extended in the four posts' directions). If there are too many discrepancies here, you may have got yourself a bowl with an uneven bottom. Adding a couple of washers in some of the posts may help. 
 
 <img width="815" height="759" alt="image" src="https://github.com/user-attachments/assets/7c3ff825-891f-4daf-88fa-f1e8d613cd77" />
 
-- The distance in the model is 30.4mm. The height of the sand bed + acrylic holder is 25.75, leaving us a gap of 4.65mm (from the top of the magnet cup to the bottom of the sand bed). The magnet cup depth is 6mm; therefore, we should have the magnet adapter of 6mm + 4.65mm - 1mm (tolerance) = 9.65mm. You'd want to swap out 4.65 with your smallest gap measured above to make sure we have enough clearance. You can then scale the height of the adapter in your slicer.
+- The distance in the model is 30.4mm. The height of the sand bed + acrylic holder is 25.75, leaving us a gap of 4.65mm (from the top of the magnet cup to the bottom of the sand bed). The magnet cup depth is 6mm; therefore, we should have the magnet adapter of 6mm + 4.65mm - 1mm (tolerance) = 9.65mm. You'd want to swap out 4.65 with your smallest gap measured above to make sure we have enough clearance. You can then scale the height of the adapter in your slicer. 
 
 - Once I receive enough feedback here, I can standardize a couple of adapter sizes and include them in the model. 
 
