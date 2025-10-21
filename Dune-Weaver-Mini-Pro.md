@@ -7,7 +7,7 @@ If you have any questions or feedback, please use the #qna-dune-weaver-pro chann
 - [BOM](https://github.com/tuanchris/dune-weaver/wiki/DWMP-BOM)
 - [Firmware](https://github.com/tuanchris/dune-weaver/wiki/Installing-microcontroller-firmware)
 - [Software](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code)
-- [Assembly instructions](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Pro-Assembly-Instructions)
+- [Assembly instructions](https://github.com/tuanchris/dune-weaver/wiki/Mini-Pro-Assembly-Instructions)
 - [DW LED](https://github.com/tuanchris/dune-weaver/wiki/DW-LED)
 - [WLED](https://github.com/tuanchris/dune-weaver/wiki/WLED-integration) (WLED is not recommended anymore. It's still here for compatibility. Please refer to DW LED.)
 
