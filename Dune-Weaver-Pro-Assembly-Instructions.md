@@ -71,8 +71,11 @@
 
 
 ## Wiring
+<img width="886" height="1030" alt="image" src="https://github.com/user-attachments/assets/1188396f-ad3c-48c4-9fba-2ddee426e36d" />
 
-![image](https://github.com/user-attachments/assets/ff1d17a3-890f-44d9-882e-7ea9bf4b1b45)
+- Add the Pi Zero 2W and wire them to the DLC32. If you still use WLED (not recommended anymore; check out [DW LED](https://github.com/tuanchris/dune-weaver/wiki/DW-LED)), attach the ESP32 as well. 
+
+- You can still use a USB connection between the DLC32 and the Pi, but I recommend skipping it so you can save an adapter. There are some additional steps as outlined [here](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code#setting-up-uart-over-pin). 
 
 
 - With this design, I use a single 12V 5A to power everything. Whether or not you can use the same power supply depends on the LED that you choose. My LED is 12V WS2815 60 LEDs/m. If you have more LEDs/m, you may need to increase the power supply's current.
