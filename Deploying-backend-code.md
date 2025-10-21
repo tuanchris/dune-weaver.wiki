@@ -197,6 +197,23 @@ Open up a browser on your phone or on your computer to access the web UI.
 - If deployed onto a raspberry pi, the address should be `raspberry.local:8080` or `<raspberrypi_ip_address>:8080`
 
 ---
+## Setting up UART over Pin
+```
+sudo nano /boot/firmware/config.txt
+```
+Add the following line at the bottom of the file: `dtoverlay=miniuart-bt`
+Add the following to the bottom of your firmware config: 
+```
+uart1:
+  txd_pin: gpio.19
+  rxd_pin: gpio.18
+  baud: 115200
+  mode: 8N1
+uart_channel1:
+  uart_num: 1
+```
+**Important**: Make sure you have a shared ground connection between the Pi and the DLC32. If you power the Pi from the DLC32, this will suffice. 
+---
 
 ## Troubleshooting
 ### Check Docker Logs
