@@ -13,7 +13,7 @@ Price: 2025-03-04
 - Raspberry Pi Zero 2W - $25.45 - https://www.pishop.ca/product/raspberry-pi-zero-2-w-with-header/
 - Raspberry Pi Zero Adapter Kit - $7.95 - https://www.pishop.ca/product/raspberry-pi-zero-adapter-kit/?searchid=0
 - IKEA VITTSJÖ table x1 - $69.99 - https://www.ikea.com/ca/en/p/vittsjoe-coffee-table-black-brown-glass-80213309/
-- Round N52 Magnet (diameter: 10-20mm, thickness: 3-8mmm) Example: https://a.co/d/aVJjzTW
+- Round N52 Magnet (diameter: 10-20mm, thickness: 3-8mmm) Example: https://a.co/d/fA1r7Y4
 - 10mm magnet ball - $5.33 - https://www.aliexpress.com/item/1005003648972148.html
 - ESP32 - $9.33 -  https://a.co/d/cyxkhWf
 - LED 5m 60 IP30 WS2815 - $13.08 - https://www.aliexpress.com/item/1005004289391906.html
