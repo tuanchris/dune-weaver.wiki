@@ -16,7 +16,7 @@ Price: 2025-10-20 (in CAD)
 - 12V power jacks - $10.99 - https://a.co/d/2dachO8
 - SD card - $7.66 - https://a.co/d/glDtPYv
 - Dupont jumpers - $12.99 - https://a.co/d/072jy20
-- 12V 1A power source - $14.59 - https://a.co/d/5ltxdcg
+- 12V 3A power source - $15.76 - https://a.co/d/3NjAWo3
 - Steel ball (8-12 mm works best) x 1: https://a.co/d/4fQMlv6
 - 10x3 Magnet x3 (5, 10, 15, 20mm magnets supported. At least 3mm thickness) - https://a.co/d/f7UroKo
 - 2 M4x15mm self taping screws
