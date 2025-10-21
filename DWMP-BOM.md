@@ -5,6 +5,7 @@
 Price: 2025-10-20 (in CAD)
 
 - Ikea Blanda Serving Bowl (28cm/11" version) x1 - $19.99 - https://www.ikea.com/ca/en/p/blanda-matt-serving-bowl-bamboo-60214343/
+- 10 * 10 inch, 0.12 inch thick Acrylic x1 - $9.49 - https://a.co/d/0kmAeLm
 - DLC32 + TMC2209 drivers x1 (Package 12) - $36.86 - https://www.aliexpress.com/item/1005006042723755.html
 - 6810-2RS ball bearings x1 - $8 https://a.co/d/1jTQw12
 - Nema 17HS4023 motors x2 - $17.98 - https://www.aliexpress.com/item/1005003874936862.html
