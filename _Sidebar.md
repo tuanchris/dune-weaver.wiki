@@ -18,7 +18,7 @@
 - [Firmware](https://github.com/tuanchris/dune-weaver/wiki/Installing-microcontroller-firmware)
 - [Software](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code)
 - [Assembly instructions](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Pro-Assembly-Instructions)
-- [DW LED](https://github.com/tuanchris/dune-weaver/wiki/DW-LED)
+- [DW LEDs](https://github.com/tuanchris/dune-weaver/wiki/DW-LEDs-%E2%80%90-Native-LED-Controller)
 - ~~[WLED](https://github.com/tuanchris/dune-weaver/wiki/WLED-integration)~~
 
 ## [Dune Weaver Mini Pro](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Mini-Pro)
@@ -26,5 +26,5 @@
 - [Firmware](https://github.com/tuanchris/dune-weaver/wiki/Installing-microcontroller-firmware)
 - [Software](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code)
 - [Assembly instructions](https://github.com/tuanchris/dune-weaver/wiki/Mini-Pro-Assembly-Instructions)
-- [DW LED](https://github.com/tuanchris/dune-weaver/wiki/DW-LED)
+- [DW LEDs](https://github.com/tuanchris/dune-weaver/wiki/DW-LEDs-%E2%80%90-Native-LED-Controller)
 - ~~[WLED](https://github.com/tuanchris/dune-weaver/wiki/WLED-integration)~~
