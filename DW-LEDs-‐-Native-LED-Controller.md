@@ -1,4 +1,3 @@
-# DW LEDs - Native LED Controller
 
 ## Overview
 
