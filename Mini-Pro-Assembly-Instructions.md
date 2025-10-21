@@ -1,41 +1,63 @@
+## Printing Instructions
+- Everything can be printed out of PLA. If you prefer, you can print the gears with PETG, but avoid mixing and matching materials for moving parts (e.g., a radial arm in PLA, a spur gear in PETG).
+- Save the magnet cup for last because you may have to scale this part to fit your particular setup. 
+- The acrylic holder is very fragile, so you should handle it with care. If you manage to break off a handful of the vent parts, you can use super glue to reattach them.
+- If you have a printer bed bigger than 256mm^3, you can also print the acrylic holder in 1 piece. 
+
+## Assembly instructions
+- Start by assembling the electronics and make sure that everything works before mounting them in the bowl. 
+
+- Test fit your bearing to the motor holder and the big angular gear. If needed, add threaded inserts and use M3 set screws (or short screws). 
+
+- Attach the motor wires, sit the two motors in their slots (label the wires so you know what cable is for what axis. Add the motor holder and secure it with 4 M3 screws (corners). You can also secure the motor to the holder, but it's optional.
+<img width="832" height="832" alt="image" src="https://github.com/user-attachments/assets/8116ae62-4995-4bac-ae71-d548abe47b6c" />
+
+- Flip the motor base around and secure the DLC32 to the motor base using 3 M3 screws. The orientation should match as follows. 
+<img width="764" height="669" alt="image" src="https://github.com/user-attachments/assets/01e697dc-3d44-4c11-883a-c57638213646" />
+
+- Add the Pi Zero 2W and wire them to the DLC32 (wiring diagram to follow, but similar to the DWP). If you still use WLED (not recommended anymore; check out DW LED), attach the ESP32 as well. After that, secure the Pi and the ESP32 to the base using M3 screws. 
+- Add wires for LED (dupont) (To be updated) 
+- Secure the base to the base holder with m3 screws 
+<img width="1163" height="657" alt="image" src="https://github.com/user-attachments/assets/b5d04f9c-fd18-4818-b0e4-cc0d5ce5bdd0" />
+
+- Add the angular gear, radial arm and two spur gears (the longer one in the center)
+
+<img width="752" height="758" alt="image" src="https://github.com/user-attachments/assets/dea66e46-f606-4538-b1b5-2e8feef37d6b" />
+
+- Add the LED strip to the sand bed. You should have a connector here so you can easily take off the base. LED strips usually come with both female and male connectors. On the other end, you can use a heat-shrink tube or your preferred method to connect to the DuPont wires. 
+- Add the Eva foam to the sand bed, secure it in place using double-sided tape. Don't overlap any tape sections.
+![37CFB452-17BF-4DF4-8288-0981FEE93921_1_105_c](https://github.com/user-attachments/assets/a91baccd-aa88-496f-901a-eaab3514d566)
+
+- Test fit your two pieces of acrylic holder to the top of the wooden bowl first. The ring should sit flush with the top of the bowl. Next, add the acrylic in place. Everything should fit nicely. Please reach out to me in Discord if you have any problems and I can provide some adjustments.
+
+- Glue (hot or instant) the acrylic holder to the sand bed. If your acrylic holder is printed in two segments, use electrical tape (preferably on the underside) to prevent light leak. You may also want to add some super glue to secure the electrical tape in place.
+
+<img width="968" height="848" alt="image" src="https://github.com/user-attachments/assets/77a0d4aa-a19c-450f-bf06-90187dfc0291" />
+
+- Cut out a small section of the LED ring for the LED wires to come through. 
+
 - Drill a hole through the wooden base and add a female-to-male DC cable. Make sure that the power cable can connect fully and there's current. Secure the female side with hot glue. 
 
 ![2D0BD7D6-7AF8-4D15-82AC-41F203CC5395_1_105_c](https://github.com/user-attachments/assets/e70bf5ee-6154-4509-9e9f-2d00410fdcc5)
 ![1ED18CC4-E502-455B-9E6F-2C8DA4D61EEB_1_105_c](https://github.com/user-attachments/assets/d738390e-4a36-4c76-b22d-9b43481f07fe)
 ![50558755-F2CC-4671-9CD6-B221B8250948_1_105_c](https://github.com/user-attachments/assets/a637f1d2-f4f5-4364-9b89-63406dd71d58)
 
-
-- Add four threaded inserts (M3) to the base holders.
-<img width="643" height="921" alt="image" src="https://github.com/user-attachments/assets/158a261d-b8b1-4250-ae59-57097956af8e" />
-
-- Secure the base holder to the wooden base. Make sure that the base holder is level with the bottom of the bowl. You may want to secure with two sided tape first, before screwing down with 10mm wood screw (M3 or M4)
+- Use the drill template as a guide at the bottom (thanks, Bill, for the idea), drill two holes to secure the base in place. You can also use thin two-sided tape or other adhesive here. Please be mindful that we don't have a lot of clearance height. Use M3 or M4 10mm wood screws to secure the base holder to the bowl. Make sure that the base holder is level with the bottom of the bowl.  
 <img width="886" height="802" alt="image" src="https://github.com/user-attachments/assets/b4e98570-f846-46c9-88f5-136cd0abe383" />
 
-- Test fit your bearing to the motor holder and the big angular gear. If needed, add threaded inserts and use M3 set screws (or short screws). 
+- Add the motor assembly and secure in place
+<img width="825" height="764" alt="image" src="https://github.com/user-attachments/assets/660a8b42-f814-4951-ae5e-2aa9287afd40" />
 
-- Add the motor wires, sit the two motors in their slots (label the wires so you know what cable is for what axis. Add the motor holder and secure it with 4 M3 screws (corners) 
-<img width="1000" height="856" alt="image" src="https://github.com/user-attachments/assets/1c467a0d-6605-4350-90ca-b1b63893008d" />
+- Now, you want to measure the distance from the top of the magnet ring to the top of the bowl in various places (center, fully extend in 4 directions) 
 
-- Flip the motor base around and secure the DLC32 to the motor base. The orientation should match as follows. 
-<img width="764" height="669" alt="image" src="https://github.com/user-attachments/assets/01e697dc-3d44-4c11-883a-c57638213646" />
+<img width="815" height="759" alt="image" src="https://github.com/user-attachments/assets/7c3ff825-891f-4daf-88fa-f1e8d613cd77" />
 
-- Add the ESP32 and the Pi zero 2w and do wire them to the DLC32 (wiring diagram to follow, but similar to the DWP). 
-- Add wires for LED (dupont) (To be updated) 
-- Secure the base to the base holder with m3 screws 
-<img width="1158" height="619" alt="image" src="https://github.com/user-attachments/assets/eeb1cb03-6644-436d-9520-a7de07e53d29" />
+- The distance in the model is 30.4mm. The height of the sand bed + acrylic holder is 25.75, leaving us a gap of 4.65mm (from the top of the magnet cup to the bottom of the sand bed). The magnet cup depth is 6mm; therefore, we should have the magnet adapter of 6mm + 4.65mm - 1mm (tolerance) = 9.65mm. You'd want to swap out 4.65 with your smallest gap measured above to make sure we have enough clearance. You can then scale the height of the adapter in your slicer.
 
-- Add the angular gear, radial arm and two spur gears (the longer one in the center)
+- Once I receive enough feedback here, I can standardize a couple of adapter sizes and include them in the model. 
 
-<img width="976" height="895" alt="image" src="https://github.com/user-attachments/assets/b86d3998-e5fe-49a1-87bd-00d5a048e74a" />
+<img width="699" height="755" alt="image" src="https://github.com/user-attachments/assets/4bc5fab1-443e-4940-bc0e-5989738ac8a8" />
 
-- Add the LED strip to the sand bed. Use DuPont wires or wires that come with the LED for easy disassembly. 
-- Add the Eva foam to the sand bed, secure it in place using double-sided tape. Don't overlap any tape sections.
-![37CFB452-17BF-4DF4-8288-0981FEE93921_1_105_c](https://github.com/user-attachments/assets/a91baccd-aa88-496f-901a-eaab3514d566)
-- Glue (hot or instant) the acrylic holder to the sand bed. If your acrylic holder is printed in two segments, use electrical tape to prevent light leak. Connect the led wires, add the contraption to the bowl, and add the acrylic
+- The sand bed is thin enough that you can use a steel ball here instead of a magnet ball. Make sure that you don't use a ring magnet because the steel ball can be off-center. You also don't need to use big magnets like the DWP. I actually use 3 5x3mm magnets, and they work great. 
 
-<img width="968" height="848" alt="image" src="https://github.com/user-attachments/assets/77a0d4aa-a19c-450f-bf06-90187dfc0291" />
-
-
-
-
-
+- Once the adapter is printed, add it to the magnet cup, add the sand bed + acrylic holder, sand, magnet ball or steel ball, and acrylic. Enjoy the DWMP!
