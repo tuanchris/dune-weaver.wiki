@@ -15,7 +15,10 @@
 - Flip the motor base around and secure the DLC32 to the motor base using 3 M3 screws. The orientation should match as follows. 
 <img width="764" height="669" alt="image" src="https://github.com/user-attachments/assets/01e697dc-3d44-4c11-883a-c57638213646" />
 
-- Add the Pi Zero 2W and wire them to the DLC32 (wiring diagram to follow, but similar to the DWP). If you still use WLED (not recommended anymore; check out DW LED), attach the ESP32 as well. After that, secure the Pi and the ESP32 to the base using M3 screws. 
+- Add the Pi Zero 2W and wire them to the DLC32. If you still use WLED (not recommended anymore; check out DW LED), attach the ESP32 as well. After that, secure the Pi and the ESP32 to the base using M3 screws.
+- You can still use a USB connection between the DLC32 and the Pi, but I recommend skipping it so you can save an adapter.
+<img width="886" height="1030" alt="image" src="https://github.com/user-attachments/assets/1188396f-ad3c-48c4-9fba-2ddee426e36d" />
+
 - Add wires for LED (dupont) (To be updated) 
 - Secure the base to the base holder with m3 screws 
 <img width="1163" height="657" alt="image" src="https://github.com/user-attachments/assets/b5d04f9c-fd18-4818-b0e4-cc0d5ce5bdd0" />
