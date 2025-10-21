@@ -19,7 +19,7 @@
 - [Software](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code)
 - [Assembly instructions](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Pro-Assembly-Instructions)
 - [DW LED](https://github.com/tuanchris/dune-weaver/wiki/DW-LED)
-- [WLED](https://github.com/tuanchris/dune-weaver/wiki/WLED-integration)
+- ~~[WLED](https://github.com/tuanchris/dune-weaver/wiki/WLED-integration)~~
 
 ## [Dune Weaver Mini Pro](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Mini-Pro)
 - [BOM](https://github.com/tuanchris/dune-weaver/wiki/DWMP-BOM)
@@ -27,4 +27,4 @@
 - [Software](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code)
 - [Assembly instructions](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Pro-Assembly-Instructions)
 - [DW LED](https://github.com/tuanchris/dune-weaver/wiki/DW-LED)
-- [WLED](https://github.com/tuanchris/dune-weaver/wiki/WLED-integration) (WLED is not recommended anymore. It's still here for compatibility. Please refer to DW LED.)
+- ~~[WLED](https://github.com/tuanchris/dune-weaver/wiki/WLED-integration)~~
