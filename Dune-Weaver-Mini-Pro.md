@@ -9,6 +9,5 @@ If you have any questions or feedback, please use the #qna-dune-weaver-pro chann
 - [Software](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code)
 - [Assembly instructions](https://github.com/tuanchris/dune-weaver/wiki/Dune-Weaver-Pro-Assembly-Instructions)
 - [DW LED](https://github.com/tuanchris/dune-weaver/wiki/DW-LED)
-- [WLED](https://github.com/tuanchris/dune-weaver/wiki/WLED-integration) 
+- [WLED](https://github.com/tuanchris/dune-weaver/wiki/WLED-integration) Note: WLED is not recommended anymore. It's still here for compatibility. Please refer to DW LED. 
 
-Note: WLED is not recommended anymore. It's still here for compatibility. Please refer to DW LED. 
