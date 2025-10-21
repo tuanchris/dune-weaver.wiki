@@ -61,3 +61,6 @@
 - The sand bed is thin enough that you can use a steel ball here instead of a magnet ball. Make sure that you don't use a ring magnet because the steel ball can be off-center. You also don't need to use big magnets like the DWP. I actually use 3 5x3mm magnets, and they work great. 
 
 - Once the adapter is printed, add it to the magnet cup, add the sand bed + acrylic holder, sand, magnet ball or steel ball, and acrylic. Enjoy the DWMP!
+
+
+<img width="728" height="533" alt="image" src="https://github.com/user-attachments/assets/14737b84-690c-4611-a7ee-364e8b28f9f5" />
