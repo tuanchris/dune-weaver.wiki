@@ -15,7 +15,7 @@
 - Flip the motor base around and secure the DLC32 to the motor base using 3 M3 screws. The orientation should match as follows. 
 <img width="764" height="669" alt="image" src="https://github.com/user-attachments/assets/01e697dc-3d44-4c11-883a-c57638213646" />
 
-- Add the Pi Zero 2W and wire them to the DLC32. If you still use WLED (not recommended anymore; check out DW LED), attach the ESP32 as well. After that, secure the Pi and the ESP32 to the base using M3 screws.
+- Add the Pi Zero 2W and wire them to the DLC32. If you still use WLED (not recommended anymore; check out [DW LEDs](https://github.com/tuanchris/dune-weaver/wiki/DW-LED)), attach the ESP32 as well. After that, secure the Pi and the ESP32 to the base using M3 screws.
 
 - You can still use a USB connection between the DLC32 and the Pi, but I recommend skipping it so you can save an adapter. There are some additional steps as outlined [here](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code#setting-up-uart-over-pin). 
 <img width="886" height="1030" alt="image" src="https://github.com/user-attachments/assets/1188396f-ad3c-48c4-9fba-2ddee426e36d" />
