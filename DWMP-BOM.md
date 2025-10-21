@@ -5,7 +5,7 @@ Price: 2025-10-20 (in CAD)
 - Ikea Blanda Serving Bowl (28cm/11" version) x1 - $19.99 - https://www.ikea.com/ca/en/p/blanda-matt-serving-bowl-bamboo-60214343/
 - DLC32 + TMC2209 drivers x1 (Package 12) - $36.86 - https://www.aliexpress.com/item/1005006042723755.html
 - 6810-2RS ball bearings x1 - $8 https://a.co/d/1jTQw12
-- Nema 17 42-23 motors x2 - $17.98 - https://www.aliexpress.com/item/1005003874936862.html
+- Nema 17HS4023 motors x2 - $17.98 - https://www.aliexpress.com/item/1005003874936862.html
 - Raspberry Pi Zero 2W - $25.45 - https://www.pishop.ca/product/raspberry-pi-zero-2-w-with-header/
 - Raspberry Pi Zero Adapter Kit - $7.95 - https://www.pishop.ca/product/raspberry-pi-zero-adapter-kit/?searchid=0
 - LED 1m 60 IP30 WS2815 - $4.89 - https://www.aliexpress.com/item/1005004289391906.html
