@@ -15,7 +15,7 @@ Price: 2025-03-04
 - IKEA VITTSJÖ table x1 - $69.99 - https://www.ikea.com/ca/en/p/vittsjoe-coffee-table-black-brown-glass-80213309/
 - Round N52 Magnet (diameter: 10-20mm, thickness: 3-8mmm) Example: https://a.co/d/fA1r7Y4
 - 10mm magnet ball - $5.33 - https://www.aliexpress.com/item/1005003648972148.html
-- ESP32 - $9.33 -  https://a.co/d/cyxkhWf
+- ~~ESP32 - $9.33 -  https://a.co/d/cyxkhWf~~
 - LED 5m 60 IP30 WS2815 - $13.08 - https://www.aliexpress.com/item/1005004289391906.html
 - Sand - $24.99 - https://a.co/d/hAw8JXf
 - 1mm EVA Foam - $31.99 - https://a.co/d/j0x5PqY
@@ -45,7 +45,7 @@ Price: 2025-03-04
 - IKEA VITTSJÖ table (1) - $80 - https://www.ikea.com/us/en/p/vittsjoe-coffee-table-black-brown-glass-80213309/
 - N52 Disc Magnets (one pack) - 19x3mm - $24 - https://amzn.to/3Dkzi1Q
 - 10mm magnet ball - $5.33 - https://www.aliexpress.com/item/1005003648972148.html
-- ESP32 (one 3 pack) - $20 - https://amzn.to/41FKWgZ
+- ~~ESP32 (one 3 pack) - $20 - https://amzn.to/41FKWgZ~~
 - LED WS2815 5m 12v - $38 - https://amzn.to/41isCcw
 - White sand 80-100 mesh - $19 - https://amzn.to/3QL7Duc
 - 1mm EVA Foam - $19 - https://amzn.to/4haZk5k
@@ -77,7 +77,7 @@ Price: 2025-03-04
 - Raspberry Pi Zero 2W - US $27.92 - https://www.aliexpress.com/item/1005007524151459.html - Bundle: Zero W B Package
 - 15x3mm N52 magnet - US $3.94 - https://www.aliexpress.com/item/1005004921347672.html - Size: "15x3 Hole 4mm"
 - 10mm magnet ball - US $3.02 - https://www.aliexpress.com/item/1005003648972148.html - Metal color: "10mm"
-- ESP-WROOM-32 - US $4.01 - https://www.aliexpress.com/item/1005007464751915.html - Color: "30P CH340C TYPE-C"
+- ~~ESP-WROOM-32 - US $4.01 - https://www.aliexpress.com/item/1005007464751915.html - Color: "30P CH340C TYPE-C"~~
 - LED 5m 60 IP30 ws2815 - US $9.46 - https://www.aliexpress.com/item/1005004289391906.html - 4meter is enough but it's only a dollar more for 5m if you wanna grab some for other projects 🙂
 - 12V power jacks - US $1.13 - https://www.aliexpress.com/item/1005005350930333.html
 - Wires - 22 AWG 60m - US $21.14 - https://www.aliexpress.com/item/33016312056.html - Specification: "22 AWG 60m"
