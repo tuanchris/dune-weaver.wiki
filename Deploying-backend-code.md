@@ -178,7 +178,7 @@ If you see `Failed to start dune-weaver.service - Dune Weaver Backend.`, chances
    ```
 4. Install dependencies:
    ```sh
-   pip install -r requirements.txt
+   pip install -r requirements-nonrpi.txt
    ```
 5. Run the application:
    ```sh
