@@ -24,6 +24,10 @@
 - Secure the base to the base holder with m3 screws 
 <img width="1163" height="657" alt="image" src="https://github.com/user-attachments/assets/b5d04f9c-fd18-4818-b0e4-cc0d5ce5bdd0" />
 
+- Assemble the angular gear like this. Depending on the fit, you may want to add some glue so the radial arm won't rotate around. 
+<img width="946" height="731" alt="image" src="https://github.com/user-attachments/assets/4c5f5bf9-8fe8-4f03-bde7-c29c21d3ffea" />
+
+
 - Add the angular gear, radial arm and two spur gears (the longer one in the center)
 
 <img width="752" height="758" alt="image" src="https://github.com/user-attachments/assets/dea66e46-f606-4538-b1b5-2e8feef37d6b" />
