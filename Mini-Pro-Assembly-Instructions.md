@@ -32,6 +32,8 @@
 
 <img width="752" height="758" alt="image" src="https://github.com/user-attachments/assets/dea66e46-f606-4538-b1b5-2e8feef37d6b" />
 
+- Adjust Vref values using the instructions [here](https://github.com/tuanchris/dune-weaver/wiki/Setting-VREF).
+
 - Add the LED strip to the sand bed. You should have a connector here so you can easily take off the base. LED strips usually come with both female and male connectors. On the other end, you can use a heat-shrink tube or your preferred method to connect to the DuPont wires. 
 - Add the Eva foam to the sand bed, secure it in place using double-sided tape. Don't overlap any tape sections.
 ![37CFB452-17BF-4DF4-8288-0981FEE93921_1_105_c](https://github.com/user-attachments/assets/a91baccd-aa88-496f-901a-eaab3514d566)
