@@ -36,6 +36,11 @@ SSH allows you to remotely access your Raspberry Pi for setup and maintenance.
    ssh pi@raspberrypi.local
    ```
 4. When prompted, enter the default password (`raspberry`) or the one you configured during setup.
+5. Update and upgrade your pi (highly recommended)
+   ```sh
+   sudo apt update
+   sudo apt full-upgrade
+   ```
 
 ---
 
