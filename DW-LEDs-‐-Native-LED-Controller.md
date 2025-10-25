@@ -210,5 +210,6 @@ Response:
 **Library Issues:**
 ```bash
 docker compose pull
-docker compose restart
+docker compose down
+docker compose up -d
 ```
