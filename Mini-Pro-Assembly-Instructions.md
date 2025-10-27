@@ -20,6 +20,7 @@
 - You can still use a USB connection between the DLC32 and the Pi, but I recommend skipping it so you can save an adapter. There are some additional steps as outlined [here](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code#setting-up-uart-over-pin). 
 <img width="886" height="1030" alt="image" src="https://github.com/user-attachments/assets/1188396f-ad3c-48c4-9fba-2ddee426e36d" />
 
+- Set the 3 switches under the motor drivers to off for both axes
 - Adjust Vref values using the instructions [here](https://github.com/tuanchris/dune-weaver/wiki/Setting-VREF).
 
 - Add connector for the LED. Make sure the radial arm does not get caught with anything.
