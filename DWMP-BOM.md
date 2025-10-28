@@ -1,5 +1,5 @@
 ## Official/Canada BOM
-
+Community BOM for other regions to come. Please reach out to me if you want to contribute 🙏
 
 ### DWMP
 Price: 2025-10-20 (in CAD)
