@@ -210,6 +210,7 @@ Add the following lines at the bottom of the file:
 ```
 dtoverlay=miniuart-bt
 dtoverlay=disable-bt
+dtoverlay=pi3-miniuart-bt
 ```
 Add the following to the bottom of your firmware config: 
 ```
