@@ -206,7 +206,7 @@ Open up a browser on your phone or on your computer to access the web UI.
 ```
 sudo nano /boot/firmware/config.txt
 ```
-Add the following lines at the bottom of the file:
+Add the following lines at the bottom of the file and reboot your pi. Do `ctrl+x` then `y` to save the file. 
 ```
 dtoverlay=miniuart-bt
 dtoverlay=disable-bt
