@@ -206,7 +206,7 @@ Open up a browser on your phone or on your computer to access the web UI.
 ```
 sudo nano /boot/firmware/config.txt
 ```
-Add the following line at the bottom of the file: `dtoverlay=miniuart-bt`
+Add the following lines at the bottom of the file: `dtoverlay=miniuart-bt`, `dtoverlay=disable-bt`
 Add the following to the bottom of your firmware config: 
 ```
 uart1:
