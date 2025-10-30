@@ -52,20 +52,16 @@ Using Docker for deployment provides several advantages:
 - **Auto-Update Feature**: Software can be updated directly from the browser.
 
 ### Install Docker on Raspberry Pi
-1. Update your system:
-   ```sh
-   sudo apt update && sudo apt upgrade -y
-   ```
-2. Install Docker:
+1. Install Docker:
    ```sh
    curl -fsSL https://get.docker.com -o get-docker.sh
    sudo sh get-docker.sh
    ```
-3. Add your user to the Docker group to run Docker without `sudo`:
+2. Add your user to the Docker group to run Docker without `sudo`:
    ```sh
    sudo usermod -aG docker $USER
    ```
-4. **Important:** You need to log out and log back in for the group changes to take effect.
+3. **Important:** You need to log out and log back in for the group changes to take effect.
    ```sh
    exit
    ```
@@ -73,7 +69,7 @@ Using Docker for deployment provides several advantages:
    ```sh
    ssh pi@<your-pi-ip-address>
    ```
-5. Verify Docker is installed correctly:
+4. Verify Docker is installed correctly:
    ```sh
    docker --version
    ```
