@@ -36,10 +36,12 @@ SSH allows you to remotely access your Raspberry Pi for setup and maintenance.
    ssh pi@raspberrypi.local
    ```
 4. When prompted, enter the default password (`raspberry`) or the one you configured during setup.
-5. Update and upgrade your pi (highly recommended)
+5. Disable WLAN Power Save: `sudo raspi-config` -> Advanced Options -> WLAN Power Save -> No
+6. Update and upgrade your pi (highly recommended)
    ```sh
    sudo apt update
    sudo apt full-upgrade
+   sudo reboot
    ```
 
 ---
@@ -212,6 +214,9 @@ dtoverlay=miniuart-bt
 dtoverlay=disable-bt
 dtoverlay=pi3-miniuart-bt
 ```
+
+Run `sudo raspi-config` -> Interface Options -> Serial Port -> No -> Yes
+
 Add the following to the bottom of your firmware config: 
 ```
 uart1:
