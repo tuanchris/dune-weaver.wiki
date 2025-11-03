@@ -1,8 +1,8 @@
 ## Printing Instructions
 - Everything can be printed out of PLA. If you prefer, you can print the gears with PETG, but avoid mixing and matching materials for moving parts (e.g., a radial arm in PLA, a spur gear in PETG).
-- Save the magnet cup for last because you may have to scale this part to fit your particular setup. 
-- The acrylic holder is very fragile, so you should handle it with care. If you manage to break off a handful of the vent parts, you can use super glue to reattach them.
-- If you have a printer bed bigger than 256mm^3, you can also print the acrylic holder in 1 piece. 
+- Save the magnet cup and the sand bed for for last because you may have to scale this part to fit your particular setup. 
+- Print the acrylic holder and test fit for your bowl. I've seen reports of varying sizes for the bowl. If yours don't fit, scale the part down/up and try printing again (X, Y only, no Z). After that, you'd have to scale the sandbed accordingly.
+- If you have a printer bed bigger than 256mm^3, you can also print the acrylic holder in 1 piece.
 
 ## Assembly instructions
 - Start by assembling the electronics and make sure that everything works before mounting them in the bowl. 
