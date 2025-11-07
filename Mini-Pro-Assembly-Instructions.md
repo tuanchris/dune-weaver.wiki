@@ -86,7 +86,7 @@
 <img width="728" height="533" alt="image" src="https://github.com/user-attachments/assets/14737b84-690c-4611-a7ee-364e8b28f9f5" />
 
 ## Wiring
-- If you have an USB-a to micro USB adapter, simply skip this step and plug the dlc32 into the pi (not the power port). If not you can set up UART over pins. There are some additional steps as outlined [here](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code#setting-up-uart-over-pin).
+- If you have an USB-a to micro USB adapter, simply skip the blue and green wires and plug the dlc32 into the pi (not the power port). If not you can set up UART over pins. There are some additional steps as outlined [here](https://github.com/tuanchris/dune-weaver/wiki/Deploying-backend-code#setting-up-uart-over-pin).
 <img width="886" height="1030" alt="image" src="https://github.com/user-attachments/assets/450abd2e-83bb-4399-ba30-b9c8fafcefd7" />
 
 
