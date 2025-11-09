@@ -4,6 +4,12 @@
 - Print the acrylic holder and test fit for your bowl. I've seen reports of varying sizes for the bowl. If yours don't fit, scale the part down/up and try printing again (X, Y only, not Z). After that, you'd have to scale the sandbed accordingly (X, Y only, not Z).
 - If you have a printer bed bigger than 256mm^3, you can also print the acrylic holder in 1 piece.
 
+## 28BYJ-48 version
+For the 28BYJ-48 version, print these parts differently. The rest of the parts use the standard files. 
+
+<img width="624" height="603" alt="image" src="https://github.com/user-attachments/assets/f702722c-b85a-4da5-b9da-4d9629d98849" />
+
+
 ## Assembly instructions
 - Start by assembling the electronics and make sure that everything works before mounting them in the bowl. 
 
@@ -90,3 +96,10 @@
 <img width="886" height="1030" alt="image" src="https://github.com/user-attachments/assets/450abd2e-83bb-4399-ba30-b9c8fafcefd7" />
 
 
+### 28BYJ-48 wiring
+
+<img width="1622" height="1008" alt="image" src="https://github.com/user-attachments/assets/452d2d98-2c03-453d-98b7-2afe54a95c35" />
+
+- Wiring for the 28BYJ-48 is tricky because we have to supply power to 5 components. If you have some lying around, it's recommended to use two five-way Wago connectors for this. If not, you can always bundle the wires together. Use heat sink tube and or solder to secure the connection.
+- For the Dupont jumpers, these tend to loosen up the more you connect and disconnect them, so avoid doing that. Use hot glue to secure the connection if needed. 
+- For the motor signal wires, if you need to change direction, you should do that in the firmware file instead of physically moving the wires. 
