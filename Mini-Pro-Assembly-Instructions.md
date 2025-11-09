@@ -98,7 +98,7 @@ For the 28BYJ-48 version, print these parts differently. The rest of the parts u
 
 ### 28BYJ-48 wiring
 
-<img width="1622" height="1008" alt="image" src="https://github.com/user-attachments/assets/452d2d98-2c03-453d-98b7-2afe54a95c35" />
+<img width="1274" height="1074" alt="image" src="https://github.com/user-attachments/assets/32afd2c6-8c05-4261-b3ae-ea6a3332ee97" />
 
 - Wiring for the 28BYJ-48 is tricky because we have to supply power to 5 components. If you have some lying around, it's recommended to use two five-way Wago connectors for this. If not, you can always bundle the wires together. Use heat sink tube and or solder to secure the connection.
 - For the Dupont jumpers, these tend to loosen up the more you connect and disconnect them, so avoid doing that. Use hot glue to secure the connection if needed. 
