@@ -25,6 +25,7 @@ Price: 2025-10-20 (in CAD)
 - LED 1m 60 IP30 WS2815 (12V) or 1m 60 IP30 WS21812B (5V)- $4.89 - https://www.aliexpress.com/item/1005004289391906.html
 
 #### DWMP 28BYJ-48 version
+This version is cheaper, but the motors are noisier, less precise, and wiring is more complicated. 
 - ESP32 - $9.5 - https://a.co/d/38uq7d2 or https://a.co/d/eQ1Eac5
 - 28BYJ-48 motor + ULN2003 x2 - $5.5 - https://a.co/d/2alqW35
 - 5V 4A power supply - $13.67 - https://a.co/d/d7qtjkp
