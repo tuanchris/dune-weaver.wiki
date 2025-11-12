@@ -46,18 +46,18 @@ This guide walks you through:
 
 - Go to settings and configure your WLED IP addres as follow: 
 
-![image](https://github.com/user-attachments/assets/e49971f6-fb30-4719-b871-f62f8e3a7a57)
+  ![image](https://github.com/user-attachments/assets/e49971f6-fb30-4719-b871-f62f8e3a7a57)
 
 - Now go to the WLED UI. We would want to set up two playlists, with id 1 -> Idle, and id 2 -> Playing. You must follow this ID assignment for the code to work.
 
-![image](https://github.com/user-attachments/assets/3252f3d4-305a-42e9-8b9b-30d2c7c07cc0)
+  ![image](https://github.com/user-attachments/assets/3252f3d4-305a-42e9-8b9b-30d2c7c07cc0)
 
 - Here's a simple set up for Idle, auto turn off after 2 minutes:
 
-![image](https://github.com/user-attachments/assets/0185d3be-82bc-4030-8196-f3a855447249)
+  ![image](https://github.com/user-attachments/assets/0185d3be-82bc-4030-8196-f3a855447249)
 
 - Here's a set up for the playing effect:
 
-[![image](https://github.com/user-attachments/assets/59d67d40-d7b1-4fa4-8f7d-deeb96967fad)](https://github.com/tuanchris/dune-weaver/wiki/WLED-integration)
+  [![image](https://github.com/user-attachments/assets/59d67d40-d7b1-4fa4-8f7d-deeb96967fad)](https://github.com/tuanchris/dune-weaver/wiki/WLED-integration)
 
 - That's it! You can customize the playlists to your heart's content. If you opt to go for preset, that will work, but you will not have the same level of control. 
