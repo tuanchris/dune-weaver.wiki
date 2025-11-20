@@ -36,7 +36,15 @@ SSH allows you to remotely access your Raspberry Pi for setup and maintenance.
    ssh pi@raspberrypi.local
    ```
 4. When prompted, enter the default password (`raspberry`) or the one you configured during setup.
-5. Disable WLAN Power Save: `sudo raspi-config` -> Advanced Options -> WLAN Power Save -> No
+5. Disable WLAN Power Save:
+   ```sh
+   sudo nmcli connection
+   sudo nmcli connection modify <connection_name> 802-11-wireless.powersave 2 #Fill in connection name from previous step
+   sudo reboot
+   ```
+
+
+
 6. Update and upgrade your pi (highly recommended)
    ```sh
    sudo apt update
