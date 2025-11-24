@@ -1,5 +1,5 @@
-- Print the enclosure last, starting with the base and the gears
-- Use a smooth plate for the radial arm for the best result.
-- There's a pause after printing the calibrations for two plates: angular gear and radial arm. Remove the calibration lines and continue to print.
-- After confirming the electronics works, move on to print the enclosure. 
-- Use a smooth plate or an effect plate to print the LED Cover
+# This page has moved
+
+This documentation has been moved to:
+
+**[https://duneweaver.com/docs/dw-pro-printing](https://duneweaver.com/docs/dw-pro-printing?utm_source=github&utm_medium=wiki&utm_campaign=docs_migration)**

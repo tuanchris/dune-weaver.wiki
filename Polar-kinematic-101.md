@@ -1,3 +1,5 @@
-I came across Mark Rober's Sand Garden design after finishing the Dune Weaver. He has a video that perfectly explains how the Dune Weaver and the polar kinematic work. Even though his design is different than mine, the principles are the same. 
+# This page has moved
 
-Check out the video [here](https://www.youtube.com/embed/RC0neIqPUcw?start=283&end=499).
+This documentation has been moved to:
+
+**[https://duneweaver.com/docs/polar-kinematic-101](https://duneweaver.com/docs/polar-kinematic-101?utm_source=github&utm_medium=wiki&utm_campaign=docs_migration)**
